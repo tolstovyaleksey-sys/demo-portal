@@ -1,1 +1,12 @@
-[]
+[
+ {
+  "provider": "KA Gaming",
+  "fail_rate": 1.0,
+  "checked": 933
+ },
+ {
+  "provider": "Betsoft",
+  "fail_rate": 1.0,
+  "checked": 249
+ }
+]

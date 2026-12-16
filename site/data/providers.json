@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-16T22:39Z",
+ "updated": "2026-12-16T23:37Z",
  "providers": [
   {
    "provider": "KA Gaming",
    "games": 1068,
    "links": 1068,
    "frame_ok": 0,
-   "frame_blocked": 0,
+   "frame_blocked": 933,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 933,
+   "fail_rate": 1.0
   },
   {
    "provider": "Play'n GO",
@@ -95,21 +95,21 @@
    "provider": "Hölle Games",
    "games": 255,
    "links": 235,
-   "frame_ok": 0,
+   "frame_ok": 219,
    "frame_blocked": 0,
-   "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "broken": 16,
+   "checked": 235,
+   "fail_rate": 0.068
   },
   {
    "provider": "Betsoft",
    "games": 249,
    "links": 249,
    "frame_ok": 0,
-   "frame_blocked": 0,
+   "frame_blocked": 249,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 249,
+   "fail_rate": 1.0
   },
   {
    "provider": "NetEnt",
@@ -195,11 +195,11 @@
    "provider": "Apparat Gaming",
    "games": 83,
    "links": 83,
-   "frame_ok": 0,
+   "frame_ok": 83,
    "frame_blocked": 0,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 83,
+   "fail_rate": 0.0
   },
   {
    "provider": "FBMDS",
