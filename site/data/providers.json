@@ -1,45 +1,45 @@
 {
- "updated": "2026-12-16T21:59Z",
+ "updated": "2026-12-16T22:32Z",
  "providers": [
   {
    "provider": "Play'n GO",
    "games": 487,
    "links": 487,
-   "frame_ok": 0,
+   "frame_ok": 394,
    "frame_blocked": 0,
-   "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "broken": 93,
+   "checked": 487,
+   "fail_rate": 0.191
   },
   {
    "provider": "Pragmatic Play",
    "games": 460,
    "links": 460,
-   "frame_ok": 0,
+   "frame_ok": 451,
    "frame_blocked": 0,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 451,
+   "fail_rate": 0.0
   },
   {
    "provider": "BGaming",
    "games": 360,
    "links": 333,
-   "frame_ok": 0,
-   "frame_blocked": 0,
-   "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "frame_ok": 282,
+   "frame_blocked": 30,
+   "broken": 21,
+   "checked": 333,
+   "fail_rate": 0.153
   },
   {
    "provider": "Habanero",
    "games": 229,
    "links": 229,
-   "frame_ok": 0,
+   "frame_ok": 229,
    "frame_blocked": 0,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 229,
+   "fail_rate": 0.0
   }
  ]
 }
