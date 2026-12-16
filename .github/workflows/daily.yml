@@ -1,0 +1,36 @@
+# Checker + watchdog + publish. No LLM, no tokens.
+name: daily
+on:
+  schedule: [{cron: "17 3 * * *"}]
+  push: {branches: [main], paths: ["data/raw/**", "site/**", "scripts/**"]}
+  workflow_dispatch:
+permissions: {contents: write, pages: write, id-token: write, issues: write}
+concurrency: {group: daily, cancel-in-progress: false}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 20}
+      - run: npm i playwright@1.49.1 && npx playwright install --with-deps chromium
+      - run: python3 scripts/merge.py
+      - run: node scripts/check.mjs --limit 1500
+      - run: python3 scripts/merge.py && python3 scripts/health.py
+      - name: Open repair issues for broken providers
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          gh label create repair --color B60205 2>/dev/null || true
+          python3 -c "import json;[print(q['provider']) for q in json.load(open('data/repair_queue.json'))]" | while read -r p; do
+            t="repair: $p"
+            gh issue list --label repair --state open --search "\"$t\" in:title" --json number -q '.[0].number' | grep -q . \
+              || gh issue create --title "$t" --label repair --body "Over 30% of checked $p links fail. See data/report.md and docs/AGENTS.md (repair agent)."
+          done
+      - name: Commit data
+        run: |
+          git config user.name "portal-bot"; git config user.email "portal-bot@users.noreply.github.com"
+          git add data site/data && git commit -m "data: daily check" || echo "no changes"
+          git push
+      - uses: actions/upload-pages-artifact@v3
+        with: {path: site}
+      - uses: actions/deploy-pages@v4

@@ -1,0 +1,34 @@
+# LLM agents. They run only on demand, so tokens are spent only when something is broken
+# or new providers are queued. Needs repository secret ANTHROPIC_API_KEY.
+name: agents
+on:
+  issues: {types: [opened, labeled]}
+  schedule: [{cron: "41 4 1 * *"}]   # collector: once a month
+  workflow_dispatch:
+permissions: {contents: write, issues: write, pull-requests: write, id-token: write}
+jobs:
+  repair:
+    if: github.event_name == 'issues' && contains(github.event.issue.labels.*.name, 'repair')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: anthropics/claude-code-action@v1
+        with:
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          claude_args: "--model claude-sonnet-5-5 --max-turns 30 --allowedTools WebFetch,WebSearch,Read,Edit,Write,Bash"
+          prompt: |
+            You are the repair agent. Follow docs/AGENTS.md, section "Repair agent".
+            Issue: "${{ github.event.issue.title }}" (#${{ github.event.issue.number }}).
+            Fix the provider's links in data/raw/, commit to main, then comment on the issue with what changed and close it.
+  collect:
+    if: github.event_name != 'issues'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: anthropics/claude-code-action@v1
+        with:
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          claude_args: "--model claude-sonnet-5-5 --max-turns 60 --allowedTools WebFetch,WebSearch,Read,Edit,Write,Bash"
+          prompt: |
+            You are the collector agent. Follow docs/AGENTS.md, section "Collector agent".
+            Take the next 3 providers from data/queue.txt, write their data/raw/*.csv, remove them from the queue, commit to main.

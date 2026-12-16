@@ -1,0 +1,81 @@
+// Checker agent (no LLM): opens demo links inside an iframe on a local page
+// and records whether the game loads there.
+// Usage: node scripts/check.mjs [--limit N]
+// Picks never-checked games first, then the oldest checks. Writes data/checks.csv.
+import { chromium } from 'playwright';
+import fs from 'node:fs';
+import http from 'node:http';
+
+const ROOT = new URL('..', import.meta.url).pathname;
+const LIMIT = Number(process.argv[process.argv.indexOf('--limit') + 1]) || 300;
+const CONC = 6, TIMEOUT = 25000;
+const today = new Date().toISOString().slice(0, 10);
+
+const games = JSON.parse(fs.readFileSync(ROOT + 'site/data/games.json')).games.filter(g => g.demo_url);
+const checksPath = ROOT + 'data/checks.csv';
+const checks = new Map();
+if (fs.existsSync(checksPath)) {
+  const [head, ...rows] = fs.readFileSync(checksPath, 'utf8').trim().split('\n');
+  const h = head.split(',');
+  for (const r of rows) { const v = r.split(','); checks.set(v[0], Object.fromEntries(h.map((k, i) => [k, v[i] || '']))); }
+}
+const queue = games
+  .map(g => ({ g, at: checks.get(g.id)?.checked_at || '' }))
+  .sort((a, b) => a.at.localeCompare(b.at))
+  .slice(0, LIMIT).map(x => x.g);
+
+// local host page that frames the game, like a client site would
+const server = http.createServer((req, res) => {
+  const u = new URL(req.url, 'http://x').searchParams.get('u') || '';
+  res.setHeader('content-type', 'text/html');
+  res.end(`<!doctype html><iframe id=f style="width:1280px;height:720px" src="${u.replace(/"/g, '&quot;')}"></iframe>`);
+}).listen(0);
+const port = server.address().port;
+
+function framePolicy(headers) {
+  const xfo = (headers['x-frame-options'] || '').toLowerCase();
+  const csp = (headers['content-security-policy'] || '').toLowerCase();
+  if (xfo.includes('deny') || xfo.includes('sameorigin')) return 'blocked';
+  const fa = csp.match(/frame-ancestors([^;]*)/);
+  if (fa && !fa[1].includes('*')) return 'blocked';
+  return 'ok';
+}
+
+async function checkOne(browser, g) {
+  const page = await browser.newPage();
+  let policy = 'ok', status = 0;
+  page.on('response', r => {
+    if (r.frame() !== page.mainFrame() && r.request().resourceType() === 'document') {
+      status = r.status(); if (framePolicy(r.headers()) === 'blocked') policy = 'blocked';
+    }
+  });
+  try {
+    await page.goto(`http://localhost:${port}/?u=${encodeURIComponent(g.demo_url)}`, { timeout: TIMEOUT });
+    await page.waitForTimeout(6000);
+    const child = page.frames().find(f => f !== page.mainFrame());
+    const text = child ? (await child.evaluate(() => document.body?.innerText || '').catch(() => '')).slice(0, 2000).toLowerCase() : '';
+    const hasCanvas = child ? await child.evaluate(() => !!document.querySelector('canvas,iframe')).catch(() => false) : false;
+    let iframe;
+    if (policy === 'blocked') iframe = 'blocked';
+    else if (status >= 400 || /game not found|not available|error 404|access denied/.test(text)) iframe = 'broken';
+    else if (hasCanvas || text.length > 0) iframe = 'ok';
+    else iframe = 'broken';
+    return { direct_check: iframe === 'broken' ? 'broken' : 'opens', iframe_check: iframe };
+  } catch { return { direct_check: 'broken', iframe_check: 'broken' }; }
+  finally { await page.close(); }
+}
+
+const browser = await chromium.launch();
+let i = 0;
+await Promise.all(Array.from({ length: CONC }, async () => {
+  while (i < queue.length) {
+    const g = queue[i++];
+    const r = await checkOne(browser, g);
+    checks.set(g.id, { id: g.id, provider: g.provider.replace(/,/g, ' '), ...r, checked_at: today });
+  }
+}));
+await browser.close(); server.close();
+
+const cols = ['id', 'provider', 'direct_check', 'iframe_check', 'checked_at'];
+fs.writeFileSync(checksPath, [cols.join(','), ...[...checks.values()].map(c => cols.map(k => c[k] || '').join(','))].join('\n') + '\n');
+console.log(`checked ${queue.length}`);

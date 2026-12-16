@@ -1,0 +1,45 @@
+{
+ "updated": "2026-12-16T21:59Z",
+ "providers": [
+  {
+   "provider": "Play'n GO",
+   "games": 487,
+   "links": 487,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Pragmatic Play",
+   "games": 460,
+   "links": 460,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "BGaming",
+   "games": 360,
+   "links": 333,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Habanero",
+   "games": 229,
+   "links": 229,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  }
+ ]
+}
