@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-16T22:35Z",
+ "updated": "2026-12-16T22:39Z",
  "providers": [
+  {
+   "provider": "KA Gaming",
+   "games": 1068,
+   "links": 1068,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
   {
    "provider": "Play'n GO",
    "games": 487,
@@ -32,6 +42,96 @@
    "fail_rate": 0.153
   },
   {
+   "provider": "Red Tiger",
+   "games": 357,
+   "links": 357,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "CT Interactive",
+   "games": 339,
+   "links": 339,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Spinomenal",
+   "games": 327,
+   "links": 327,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Evoplay",
+   "games": 272,
+   "links": 272,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Booming Games",
+   "games": 261,
+   "links": 259,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Hölle Games",
+   "games": 255,
+   "links": 235,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Betsoft",
+   "games": 249,
+   "links": 249,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "NetEnt",
+   "games": 249,
+   "links": 240,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Endorphina",
+   "games": 243,
+   "links": 243,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
    "provider": "Habanero",
    "games": 229,
    "links": 229,
@@ -40,6 +140,86 @@
    "broken": 0,
    "checked": 229,
    "fail_rate": 0.0
+  },
+  {
+   "provider": "GameArt",
+   "games": 193,
+   "links": 193,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Kalamba Games",
+   "games": 187,
+   "links": 187,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Hacksaw Gaming",
+   "games": 165,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "PG Soft",
+   "games": 159,
+   "links": 158,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Fazi",
+   "games": 121,
+   "links": 121,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Apparat Gaming",
+   "games": 83,
+   "links": 83,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "FBMDS",
+   "games": 62,
+   "links": 62,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Wazdan",
+   "games": 5,
+   "links": 5,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
   }
  ]
 }
