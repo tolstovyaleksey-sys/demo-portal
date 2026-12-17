@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-16T23:37Z",
+ "updated": "2026-12-17T10:28Z",
  "providers": [
   {
    "provider": "KA Gaming",
    "games": 1068,
    "links": 1068,
    "frame_ok": 0,
-   "frame_blocked": 933,
+   "frame_blocked": 1068,
    "broken": 0,
-   "checked": 933,
+   "checked": 1068,
    "fail_rate": 1.0
   },
   {
@@ -55,21 +55,21 @@
    "provider": "CT Interactive",
    "games": 339,
    "links": 339,
-   "frame_ok": 0,
+   "frame_ok": 339,
    "frame_blocked": 0,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 339,
+   "fail_rate": 0.0
   },
   {
    "provider": "Spinomenal",
    "games": 327,
    "links": 327,
-   "frame_ok": 0,
+   "frame_ok": 327,
    "frame_blocked": 0,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 327,
+   "fail_rate": 0.0
   },
   {
    "provider": "Evoplay",
@@ -77,19 +77,19 @@
    "links": 272,
    "frame_ok": 0,
    "frame_blocked": 0,
-   "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "broken": 10,
+   "checked": 10,
+   "fail_rate": 1.0
   },
   {
    "provider": "Booming Games",
    "games": 261,
    "links": 259,
    "frame_ok": 0,
-   "frame_blocked": 0,
+   "frame_blocked": 259,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 259,
+   "fail_rate": 1.0
   },
   {
    "provider": "Hölle Games",
@@ -126,10 +126,10 @@
    "games": 243,
    "links": 243,
    "frame_ok": 0,
-   "frame_blocked": 0,
+   "frame_blocked": 243,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 243,
+   "fail_rate": 1.0
   },
   {
    "provider": "Habanero",
@@ -155,11 +155,11 @@
    "provider": "Kalamba Games",
    "games": 187,
    "links": 187,
-   "frame_ok": 0,
+   "frame_ok": 180,
    "frame_blocked": 0,
-   "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "broken": 7,
+   "checked": 187,
+   "fail_rate": 0.037
   },
   {
    "provider": "Hacksaw Gaming",

@@ -2,11 +2,26 @@
  {
   "provider": "KA Gaming",
   "fail_rate": 1.0,
-  "checked": 933
+  "checked": 1068
+ },
+ {
+  "provider": "Evoplay",
+  "fail_rate": 1.0,
+  "checked": 10
+ },
+ {
+  "provider": "Booming Games",
+  "fail_rate": 1.0,
+  "checked": 259
  },
  {
   "provider": "Betsoft",
   "fail_rate": 1.0,
   "checked": 249
+ },
+ {
+  "provider": "Endorphina",
+  "fail_rate": 1.0,
+  "checked": 243
  }
 ]
