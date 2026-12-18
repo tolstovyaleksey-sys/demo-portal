@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T10:28Z",
+ "updated": "2026-12-18T10:19Z",
  "providers": [
   {
    "provider": "KA Gaming",
@@ -25,10 +25,10 @@
    "provider": "Pragmatic Play",
    "games": 460,
    "links": 460,
-   "frame_ok": 451,
+   "frame_ok": 460,
    "frame_blocked": 0,
    "broken": 0,
-   "checked": 451,
+   "checked": 460,
    "fail_rate": 0.0
   },
   {
@@ -45,11 +45,11 @@
    "provider": "Red Tiger",
    "games": 357,
    "links": 357,
-   "frame_ok": 0,
+   "frame_ok": 12,
    "frame_blocked": 0,
-   "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "broken": 345,
+   "checked": 357,
+   "fail_rate": 0.966
   },
   {
    "provider": "CT Interactive",
@@ -75,11 +75,11 @@
    "provider": "Evoplay",
    "games": 272,
    "links": 272,
-   "frame_ok": 0,
-   "frame_blocked": 0,
-   "broken": 10,
-   "checked": 10,
-   "fail_rate": 1.0
+   "frame_ok": 47,
+   "frame_blocked": 158,
+   "broken": 67,
+   "checked": 272,
+   "fail_rate": 0.827
   },
   {
    "provider": "Booming Games",
@@ -115,11 +115,11 @@
    "provider": "NetEnt",
    "games": 249,
    "links": 240,
-   "frame_ok": 0,
+   "frame_ok": 240,
    "frame_blocked": 0,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 240,
+   "fail_rate": 0.0
   },
   {
    "provider": "Endorphina",
@@ -145,11 +145,11 @@
    "provider": "GameArt",
    "games": 193,
    "links": 193,
-   "frame_ok": 0,
+   "frame_ok": 193,
    "frame_blocked": 0,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 193,
+   "fail_rate": 0.0
   },
   {
    "provider": "Kalamba Games",
@@ -175,21 +175,21 @@
    "provider": "PG Soft",
    "games": 159,
    "links": 158,
-   "frame_ok": 0,
-   "frame_blocked": 0,
-   "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "frame_ok": 84,
+   "frame_blocked": 44,
+   "broken": 30,
+   "checked": 158,
+   "fail_rate": 0.468
   },
   {
    "provider": "Fazi",
    "games": 121,
    "links": 121,
    "frame_ok": 0,
-   "frame_blocked": 0,
+   "frame_blocked": 121,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 121,
+   "fail_rate": 1.0
   },
   {
    "provider": "Apparat Gaming",
@@ -206,20 +206,20 @@
    "games": 62,
    "links": 62,
    "frame_ok": 0,
-   "frame_blocked": 0,
+   "frame_blocked": 62,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 62,
+   "fail_rate": 1.0
   },
   {
    "provider": "Wazdan",
    "games": 5,
    "links": 5,
    "frame_ok": 0,
-   "frame_blocked": 0,
+   "frame_blocked": 5,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 5,
+   "fail_rate": 1.0
   }
  ]
 }
