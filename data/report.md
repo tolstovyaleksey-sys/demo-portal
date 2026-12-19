@@ -1,6 +1,6 @@
-# Report 2026-12-18
+# Report 2026-12-19
 
-Games: 6131 | links: 5907 | checked in frame: 5907 | open in frame: 3089 | blocked: 2239 | broken: 579
+Games: 6131 | links: 5907 | checked in frame: 5907 | open in frame: 3084 | blocked: 2239 | broken: 584
 
 ## Needs repair
 
@@ -25,7 +25,7 @@ Games: 6131 | links: 5907 | checked in frame: 5907 | open in frame: 3089 | block
 | Spinomenal | 327 | 327 | 327 | 327 | 0 | 0 |
 | Evoplay | 272 | 272 | 272 | 47 | 158 | 67 |
 | Booming Games | 261 | 259 | 259 | 0 | 259 | 0 |
-| Hölle Games | 255 | 235 | 235 | 219 | 0 | 16 |
+| Hölle Games | 255 | 235 | 235 | 214 | 0 | 21 |
 | Betsoft | 249 | 249 | 249 | 0 | 249 | 0 |
 | NetEnt | 249 | 240 | 240 | 240 | 0 | 0 |
 | Endorphina | 243 | 243 | 243 | 0 | 243 | 0 |

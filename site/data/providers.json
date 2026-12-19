@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T10:19Z",
+ "updated": "2026-12-19T09:53Z",
  "providers": [
   {
    "provider": "KA Gaming",
@@ -95,11 +95,11 @@
    "provider": "Hölle Games",
    "games": 255,
    "links": 235,
-   "frame_ok": 219,
+   "frame_ok": 214,
    "frame_blocked": 0,
-   "broken": 16,
+   "broken": 21,
    "checked": 235,
-   "fail_rate": 0.068
+   "fail_rate": 0.089
   },
   {
    "provider": "Betsoft",
