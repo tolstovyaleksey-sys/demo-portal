@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T09:53Z",
+ "updated": "2026-12-20T10:00Z",
  "providers": [
   {
    "provider": "KA Gaming",
@@ -15,11 +15,11 @@
    "provider": "Play'n GO",
    "games": 487,
    "links": 487,
-   "frame_ok": 394,
+   "frame_ok": 395,
    "frame_blocked": 0,
-   "broken": 93,
+   "broken": 92,
    "checked": 487,
-   "fail_rate": 0.191
+   "fail_rate": 0.189
   },
   {
    "provider": "Pragmatic Play",

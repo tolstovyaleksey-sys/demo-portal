@@ -1,6 +1,6 @@
-# Report 2026-12-19
+# Report 2026-12-20
 
-Games: 6131 | links: 5907 | checked in frame: 5907 | open in frame: 3084 | blocked: 2239 | broken: 584
+Games: 6131 | links: 5907 | checked in frame: 5907 | open in frame: 3085 | blocked: 2239 | broken: 583
 
 ## Needs repair
 
@@ -17,7 +17,7 @@ Games: 6131 | links: 5907 | checked in frame: 5907 | open in frame: 3084 | block
 | Provider | Games | Links | Checked | Open | Blocked | Broken |
 |---|---|---|---|---|---|---|
 | KA Gaming | 1068 | 1068 | 1068 | 0 | 1068 | 0 |
-| Play'n GO | 487 | 487 | 487 | 394 | 0 | 93 |
+| Play'n GO | 487 | 487 | 487 | 395 | 0 | 92 |
 | Pragmatic Play | 460 | 460 | 460 | 460 | 0 | 0 |
 | BGaming | 360 | 333 | 333 | 282 | 30 | 21 |
 | Red Tiger | 357 | 357 | 357 | 12 | 0 | 345 |
