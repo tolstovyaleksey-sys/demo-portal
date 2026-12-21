@@ -1,6 +1,6 @@
-# Report 2026-12-20
+# Report 2026-12-21
 
-Games: 6131 | links: 5907 | checked in frame: 5907 | open in frame: 3085 | blocked: 2239 | broken: 583
+Games: 6131 | links: 5907 | checked in frame: 5907 | open in frame: 3079 | blocked: 2239 | broken: 589
 
 ## Needs repair
 
@@ -21,7 +21,7 @@ Games: 6131 | links: 5907 | checked in frame: 5907 | open in frame: 3085 | block
 | Pragmatic Play | 460 | 460 | 460 | 460 | 0 | 0 |
 | BGaming | 360 | 333 | 333 | 282 | 30 | 21 |
 | Red Tiger | 357 | 357 | 357 | 12 | 0 | 345 |
-| CT Interactive | 339 | 339 | 339 | 339 | 0 | 0 |
+| CT Interactive | 339 | 339 | 339 | 338 | 0 | 1 |
 | Spinomenal | 327 | 327 | 327 | 327 | 0 | 0 |
 | Evoplay | 272 | 272 | 272 | 47 | 158 | 67 |
 | Booming Games | 261 | 259 | 259 | 0 | 259 | 0 |
@@ -31,7 +31,7 @@ Games: 6131 | links: 5907 | checked in frame: 5907 | open in frame: 3085 | block
 | Endorphina | 243 | 243 | 243 | 0 | 243 | 0 |
 | Habanero | 229 | 229 | 229 | 229 | 0 | 0 |
 | GameArt | 193 | 193 | 193 | 193 | 0 | 0 |
-| Kalamba Games | 187 | 187 | 187 | 180 | 0 | 7 |
+| Kalamba Games | 187 | 187 | 187 | 175 | 0 | 12 |
 | Hacksaw Gaming | 165 | 0 | 0 | 0 | 0 | 0 |
 | PG Soft | 159 | 158 | 158 | 84 | 44 | 30 |
 | Fazi | 121 | 121 | 121 | 0 | 121 | 0 |

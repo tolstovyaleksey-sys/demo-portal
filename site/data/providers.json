@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T10:00Z",
+ "updated": "2026-12-21T11:18Z",
  "providers": [
   {
    "provider": "KA Gaming",
@@ -55,11 +55,11 @@
    "provider": "CT Interactive",
    "games": 339,
    "links": 339,
-   "frame_ok": 339,
+   "frame_ok": 338,
    "frame_blocked": 0,
-   "broken": 0,
+   "broken": 1,
    "checked": 339,
-   "fail_rate": 0.0
+   "fail_rate": 0.003
   },
   {
    "provider": "Spinomenal",
@@ -155,11 +155,11 @@
    "provider": "Kalamba Games",
    "games": 187,
    "links": 187,
-   "frame_ok": 180,
+   "frame_ok": 175,
    "frame_blocked": 0,
-   "broken": 7,
+   "broken": 12,
    "checked": 187,
-   "fail_rate": 0.037
+   "fail_rate": 0.064
   },
   {
    "provider": "Hacksaw Gaming",
