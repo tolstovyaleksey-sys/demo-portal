@@ -1,0 +1,10 @@
+provider,game_name,game_type,provider_game_code,demo_url,link_status,direct_check,iframe_check,checked_at
+DreamPlay,3 Pots of Fortune,Slots,3-pots-of-fortune,https://api.dreamplay.games/launch/virtual?language=en&game=3-pots-of-fortune,link_ready,not_checked,not_checked,
+DreamPlay,Adventure Fortune,Slots,adventure-fortune,https://api.dreamplay.games/launch/virtual?language=en&game=adventure-fortune,link_ready,not_checked,not_checked,
+DreamPlay,Arizona Wild Express,Slots,arizona-wild-express,https://api.dreamplay.games/launch/virtual?language=en&game=arizona-wild-express,link_ready,not_checked,not_checked,
+DreamPlay,Hell Fire,Slots,hell-fire,https://api.dreamplay.games/launch/virtual?language=en&game=hell-fire,link_ready,not_checked,not_checked,
+DreamPlay,Lucky 7 Bells,Slots,lucky-7-bells,https://api.dreamplay.games/launch/virtual?language=en&game=lucky-7-bells,link_ready,not_checked,not_checked,
+DreamPlay,Magma Gold,Slots,magma-gold-hold-n-win,https://api.dreamplay.games/launch/virtual?language=en&game=magma-gold-hold-n-win,link_ready,not_checked,not_checked,
+DreamPlay,Mummy's Gold,Slots,mummys-gold,https://api.dreamplay.games/launch/virtual?language=en&game=mummys-gold,link_ready,not_checked,not_checked,
+DreamPlay,No Mames Wey!,Slots,no-mames-wey,https://api.dreamplay.games/launch/virtual?language=en&game=no-mames-wey,link_ready,not_checked,not_checked,
+DreamPlay,Royal 7s,Slots,royal-7s,https://api.dreamplay.games/launch/virtual?language=en&game=royal-7s,link_ready,not_checked,not_checked,

@@ -1,0 +1,10 @@
+provider,game_name,game_type,provider_game_code,demo_url,link_status,direct_check,iframe_check,checked_at
+Elbet,Book of the Lost Continent,Slots,200,https://launcher.elbetdev.com/slot/200/index.html?currency=EUR&language=en&version=desktop,link_ready,not_checked,not_checked,
+Elbet,Cleopatra’s Mystery Smile,Slots,202,https://launcher.elbetdev.com/slot/202/index.html?currency=EUR&language=en&version=desktop,link_ready,not_checked,not_checked,
+Elbet,Dragons Path to Riches,Slots,203,https://launcher.elbetdev.com/slot/203/index.html?currency=EUR&language=en&version=desktop,link_ready,not_checked,not_checked,
+Elbet,Money Machine,Slots,205,https://launcher.elbetdev.com/slot/205/index.html?currency=EUR&language=en&version=desktop,link_ready,not_checked,not_checked,
+Elbet,Money Machine 2,Slots,204,https://launcher.elbetdev.com/slot/204/index.html?currency=EUR&language=en&version=desktop,link_ready,not_checked,not_checked,
+Elbet,Plinko,Slots,121,https://launcher.elbet.com/crash/121/index.html?companyId=1&language=en&currency=EUR,link_ready,not_checked,not_checked,
+Elbet,Soccer Rush,Instant Win,105,https://launcher.elbet.com/crash/105/index.html?uid=84583010&%3Bversion=desktop&%3BcompanyId=1&%3Blanguage=en&%3Bcurrency=USD,link_ready,not_checked,not_checked,
+Elbet,Spicy 7s,Slots,201,https://launcher.elbetdev.com/slot/201/index.html?currency=EUR&language=en&version=desktop,link_ready,not_checked,not_checked,
+Elbet,Touchdown Rush,Slots,119,https://launcher.elbet.com/crash/119/index.html?uid=94011488&%3Bversion=desktop&%3BcompanyId=1&%3Blanguage=en&%3Bcurrency=USD,link_ready,not_checked,not_checked,
