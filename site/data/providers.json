@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T12:27Z",
+ "updated": "2026-12-22T13:05Z",
  "providers": [
   {
    "provider": "KA Gaming",
@@ -175,11 +175,11 @@
    "provider": "1spin4win",
    "games": 308,
    "links": 241,
-   "frame_ok": 0,
+   "frame_ok": 241,
    "frame_blocked": 0,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 241,
+   "fail_rate": 0.0
   },
   {
    "provider": "Hacksaw Gaming",
@@ -285,11 +285,11 @@
    "provider": "RubyPlay",
    "games": 261,
    "links": 220,
-   "frame_ok": 0,
+   "frame_ok": 2,
    "frame_blocked": 0,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 2,
+   "fail_rate": 0.0
   },
   {
    "provider": "Genii",
@@ -315,11 +315,11 @@
    "provider": "EGT Digital",
    "games": 253,
    "links": 234,
-   "frame_ok": 0,
-   "frame_blocked": 0,
+   "frame_ok": 200,
+   "frame_blocked": 34,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 234,
+   "fail_rate": 0.145
   },
   {
    "provider": "Endorphina",
@@ -385,11 +385,11 @@
    "provider": "OctoPlay",
    "games": 234,
    "links": 173,
-   "frame_ok": 0,
+   "frame_ok": 168,
    "frame_blocked": 0,
-   "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "broken": 5,
+   "checked": 173,
+   "fail_rate": 0.029
   },
   {
    "provider": "SpinOro",
@@ -435,11 +435,11 @@
    "provider": "Platipus",
    "games": 211,
    "links": 177,
-   "frame_ok": 0,
+   "frame_ok": 177,
    "frame_blocked": 0,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 177,
+   "fail_rate": 0.0
   },
   {
    "provider": "GameArt",
@@ -615,21 +615,21 @@
    "provider": "Nucleus Gaming",
    "games": 167,
    "links": 151,
-   "frame_ok": 0,
+   "frame_ok": 151,
    "frame_blocked": 0,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 151,
+   "fail_rate": 0.0
   },
   {
    "provider": "PopOK Gaming",
    "games": 167,
    "links": 144,
-   "frame_ok": 0,
+   "frame_ok": 144,
    "frame_blocked": 0,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 144,
+   "fail_rate": 0.0
   },
   {
    "provider": "Swintt",
@@ -665,11 +665,11 @@
    "provider": "Dragon Gaming",
    "games": 156,
    "links": 125,
-   "frame_ok": 0,
+   "frame_ok": 124,
    "frame_blocked": 0,
-   "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "broken": 1,
+   "checked": 125,
+   "fail_rate": 0.008
   },
   {
    "provider": "REDSTONE",
@@ -715,11 +715,11 @@
    "provider": "Quickspin",
    "games": 145,
    "links": 128,
-   "frame_ok": 0,
+   "frame_ok": 128,
    "frame_blocked": 0,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 128,
+   "fail_rate": 0.0
   },
   {
    "provider": "Nolimit City",
@@ -755,11 +755,11 @@
    "provider": "Gaming Corps",
    "games": 136,
    "links": 30,
-   "frame_ok": 0,
+   "frame_ok": 30,
    "frame_blocked": 0,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 30,
+   "fail_rate": 0.0
   },
   {
    "provider": "Spadegaming",
@@ -975,11 +975,11 @@
    "provider": "Popiplay",
    "games": 109,
    "links": 95,
-   "frame_ok": 0,
+   "frame_ok": 95,
    "frame_blocked": 0,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 95,
+   "fail_rate": 0.0
   },
   {
    "provider": "Apollo Games",
