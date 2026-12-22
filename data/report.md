@@ -1,6 +1,6 @@
 # Report 2026-12-22
 
-Games: 39495 | links: 5907 | checked in frame: 5907 | open in frame: 3075 | blocked: 2237 | broken: 595
+Games: 39495 | links: 5907 | checked in frame: 5907 | open in frame: 3080 | blocked: 2237 | broken: 590
 
 ## Needs repair
 
@@ -42,7 +42,7 @@ Games: 39495 | links: 5907 | checked in frame: 5907 | open in frame: 3075 | bloc
 | MGA | 288 | 0 | 0 | 0 | 0 | 0 |
 | Stakelogic | 285 | 0 | 0 | 0 | 0 | 0 |
 | Kalamba Games | 271 | 187 | 187 | 175 | 0 | 12 |
-| Hölle Games | 270 | 235 | 235 | 214 | 0 | 21 |
+| Hölle Games | 270 | 235 | 235 | 219 | 0 | 16 |
 | Genii | 257 | 0 | 0 | 0 | 0 | 0 |
 | RTG Slots | 256 | 0 | 0 | 0 | 0 | 0 |
 | Endorphina | 251 | 243 | 243 | 0 | 243 | 0 |

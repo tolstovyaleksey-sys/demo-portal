@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:50Z",
+ "updated": "2026-12-22T01:53Z",
  "providers": [
   {
    "provider": "KA Gaming",
@@ -265,11 +265,11 @@
    "provider": "Hölle Games",
    "games": 270,
    "links": 235,
-   "frame_ok": 214,
+   "frame_ok": 219,
    "frame_blocked": 0,
-   "broken": 21,
+   "broken": 16,
    "checked": 235,
-   "fail_rate": 0.089
+   "fail_rate": 0.068
   },
   {
    "provider": "Genii",
