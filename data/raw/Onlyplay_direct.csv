@@ -1,0 +1,13 @@
+provider,game_name,game_type,provider_game_code,demo_url,link_status,direct_check,iframe_check,checked_at
+Onlyplay,3 Crowned Pots X-Mas,Slots,3crownedpotsxmas,https://int.onlyplay.net/integration/request_frame/?game=3crownedpotsxmas,link_ready,not_checked,not_checked,
+Onlyplay,4 Royal Pots X-Mas,Slots,4royalpotsxmas,https://int.onlyplay.net/integration/request_frame/?game=4royalpotsxmas,link_ready,not_checked,not_checked,
+Onlyplay,Chicken Plinko,Plinko,chickenplinko,https://int.onlyplay.net/integration/request_frame/?game=chickenplinko,link_ready,not_checked,not_checked,
+Onlyplay,Flame Star Fortune X-Mas,Slots,flamestarfortunexmas,https://int.onlyplay.net/integration/request_frame/?game=flamestarfortunexmas,link_ready,not_checked,not_checked,
+Onlyplay,Gold & Cold,Slots,coldandgold,https://int.onlyplay.net/integration/request_frame/?game=coldandgold,link_ready,not_checked,not_checked,
+Onlyplay,Gold of Baboon,Instant Win,goldofbaboon,https://int.onlyplay.net/integration/request_frame/?game=goldofbaboon,link_ready,not_checked,not_checked,
+Onlyplay,Golden Beans Treasure,Slots,goldenbeanstreasure,https://int.onlyplay.net/integration/request_frame/?game=goldenbeanstreasure,link_ready,not_checked,not_checked,
+Onlyplay,Hit of Pig,Slots,hitofpig,https://int.onlyplay.net/integration/request_frame/?game=hitofpig,link_ready,not_checked,not_checked,
+Onlyplay,Piggy Tap,Instant Win,piggytap,https://int.onlyplay.net/integration/request_frame/?game=piggytap,link_ready,not_checked,not_checked,
+Onlyplay,Royal Fortune Fruits,Slots,royalfortunefruits,https://int.onlyplay.net/integration/request_frame/?game=royalfortunefruits,link_ready,not_checked,not_checked,
+Onlyplay,Tiger Jackpots,Slots,tigerjackpots,https://int.onlyplay.net/integration/request_frame/?game=tigerjackpots,link_ready,not_checked,not_checked,
+Onlyplay,Wild Coin Saloon,Slots,wildcoinsaloon,https://int.onlyplay.net/integration/request_frame/?game=wildcoinsaloon,link_ready,not_checked,not_checked,

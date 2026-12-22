@@ -1,0 +1,5 @@
+provider,game_name,game_type,provider_game_code,demo_url,link_status,direct_check,iframe_check,checked_at
+4ThePlayer,1k Yeti,Slots,slots-1kyeti,https://alchemy.gamingrealms.net/rgs/loadgame.html?gameId=slots-1kyeti&gameMode=DEMO&locale=en_GB&currency=USD,link_ready,not_checked,not_checked,
+4ThePlayer,4 Fantastic Lobsters,Slots,slots-4fantasticlobsters,https://alchemy.gamingrealms.net/rgs/loadgame.html?gameId=slots-4fantasticlobsters&gameMode=DEMO&locale=en_GB&currency=USD,link_ready,not_checked,not_checked,
+4ThePlayer,5 Flaming Dollars,Slots,slots-5flamingcoins,https://alchemy.gamingrealms.net/rgs/loadgame.html?gameServer=rgs-demoplay&gameMode=DEMO&gameId=slots-5flamingcoins&gameMode=DEMO&gameServer=rgs-demoplay,link_ready,not_checked,not_checked,
+4ThePlayer,5 Flaming Dollars Hot Spots,Slots,slots-5flamingdollarshsp,https://alchemy.gamingrealms.net/rgs/games/slots/5flamingdollarshsp/rgs.html?gameMode=DEMO&gameId=slots-5flamingdollarshsp&pcurl=https%3A%2F%2Falchemy.gamingrealms.net%2Frgs%2Fwrapper%2Fso-wrapper.min.js%3F1793878990980&roomName=5%20Flaming%20Dollars%20Hot%20Spots%20-%20Desktop&gameMode=DEMO,link_ready,not_checked,not_checked,

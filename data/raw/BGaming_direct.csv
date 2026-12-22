@@ -1,0 +1,6 @@
+provider,game_name,game_type,provider_game_code,demo_url,link_status,direct_check,iframe_check,checked_at
+BGaming,Aztec Irwin,Slots,AztecIrwin,https://demo.bgaming-network.com/play/AztecIrwin/FUN?server=demo,link_ready,not_checked,not_checked,
+BGaming,Backyard Grill,Slots,BackyardGrill,https://demo.bgaming-network.com/play/BackyardGrill/FUN?server=demo,link_ready,not_checked,not_checked,
+BGaming,Lucky Turkey,Slots,LuckyTurkey,https://demo.bgaming-network.com/play/LuckyTurkey/FUN?server=demo,link_ready,not_checked,not_checked,
+BGaming,Luxury Feast Hold and Win,Slots,LuxuryFeastHoldAndWin,https://demo.bgaming-network.com/play/LuxuryFeastHoldAndWin/FUN?server=demo,link_ready,not_checked,not_checked,
+BGaming,Stars & Stripes Hold and Win,Slots,StarsAndStripesHoldAndWin,https://demo.bgaming-network.com/play/StarsAndStripesHoldAndWin/FUN?server=demo,link_ready,not_checked,not_checked,

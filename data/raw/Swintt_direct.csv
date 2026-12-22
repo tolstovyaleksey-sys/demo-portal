@@ -1,0 +1,10 @@
+provider,game_name,game_type,provider_game_code,demo_url,link_status,direct_check,iframe_check,checked_at
+Swintt,Atlantis Throne Hold & Win,Slots,AtlantisThrone,https://loader.swintt-stg.net/staging/gameloader?ts=1793894819650&operatorId=SWINTT-TEST&gameId=AtlantisThrone&languageId=en&client=desktop&funMode=1,link_ready,not_checked,not_checked,
+Swintt,Chessmas,Slots,Chessmas,https://loader.swintt-stg.net/staging/gameloader?ts=1725266685062&operatorId=SWINTT-TEST&gameId=Chessmas&languageId=en&client=desktop&funMode=1,link_ready,not_checked,not_checked,
+Swintt,Crystalium,Slots,Crystalium,https://loader.swintt-stg.net/staging/gameloader?ts=1742311509162&operatorId=SWINTT-TEST&gameId=Crystalium&languageId=en&client=desktop&funMode=1,link_ready,not_checked,not_checked,
+Swintt,Elysium VIP,Slots,ElysiumVip,https://loader.swintt-stg.net/staging/gameloader?ts=1716981524304&operatorId=SWINTT-TEST&gameId=ElysiumVip&languageId=en&client=desktop&funMode=1,link_ready,not_checked,not_checked,
+Swintt,Enigma of Egypt,Slots,EnigmaOfEgypt,https://loader.swintt-stg.net/staging/gameloader?ts=1742311509162&operatorId=SWINTT-TEST&gameId=EnigmaOfEgypt&languageId=en&client=desktop&funMode=1,link_ready,not_checked,not_checked,
+Swintt,I Hate Fairytales,Slots,IHateFairytales,https://loader.swintt-stg.net/staging/gameloader?ts=1725266685062&operatorId=SWINTT-TEST&gameId=IHateFairytales&languageId=en&client=desktop&funMode=1,link_ready,not_checked,not_checked,
+Swintt,Law of Gilgamesh,Slots,LawOfGilgamesh,https://loader.swintt-stg.net/staging/gameloader?ts=1715081868301&operatorId=SWINTT-TEST&gameId=LawOfGilgamesh&languageId=en&client=desktop&funMode=1,link_ready,not_checked,not_checked,
+Swintt,Pirate Pledge Hold & Win,Slots,PiratePledge,https://loader.swintt-stg.net/staging/gameloader?ts=1731408310908&operatorId=SWINTT-TEST&gameId=PiratePledge&languageId=en&client=desktop&funMode=1,link_ready,not_checked,not_checked,
+Swintt,Wild Wild North,Slots,WildWildNorth,https://loader.swintt-stg.net/staging/gameloader?ts=1731408310908&operatorId=SWINTT-TEST&gameId=WildWildNorth&languageId=en&client=desktop&funMode=1,link_ready,not_checked,not_checked,

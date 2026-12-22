@@ -38,7 +38,7 @@ function framePolicy(headers) {
   const csp = (headers['content-security-policy'] || '').toLowerCase();
   if (xfo.includes('deny') || xfo.includes('sameorigin')) return 'blocked';
   const fa = csp.match(/frame-ancestors([^;]*)/);
-  if (fa && !fa[1].includes('*')) return 'blocked';
+  if (fa && !/(^|\s)(\*|https?:)(\s|$)/.test(fa[1])) return 'blocked';
   return 'ok';
 }
 
@@ -47,11 +47,16 @@ const capped = p => Promise.race([p, new Promise(res => setTimeout(res, 60000, {
 
 async function checkOne(browser, g) {
   const page = await browser.newPage();
-  let policy = 'ok', status = 0;
+  let policy = 'ok', status = 0; // of the last document loaded in the game frame
   page.on('response', r => {
-    if (r.frame() !== page.mainFrame() && r.request().resourceType() === 'document') {
-      status = r.status(); if (framePolicy(r.headers()) === 'blocked') policy = 'blocked';
-    }
+    try {
+      // Only the game's own frame counts, and only its final answer: browsers ignore
+      // X-Frame-Options on redirects and on frames nested inside the game.
+      const f = r.frame();
+      if (r.request().resourceType() !== 'document' || f.parentFrame() !== page.mainFrame()) return;
+      if (r.status() >= 300 && r.status() < 400) return;
+      status = r.status(); policy = framePolicy(r.headers());
+    } catch {}
   });
   try {
     await page.goto(`http://localhost:${port}/?u=${encodeURIComponent(g.demo_url)}`, { timeout: TIMEOUT });
@@ -71,7 +76,7 @@ async function checkOne(browser, g) {
     if (last) text = (await last.evaluate(() => document.body?.innerText || '').catch(() => text)).slice(0, 2000).toLowerCase();
     let iframe;
     if (policy === 'blocked') iframe = 'blocked';
-    else if (status >= 400 || /game not found|not available|error 404|access denied|connection problem|an error has occurred/.test(text)) iframe = 'broken';
+    else if (status >= 400 || /game not found|not available|error 404|access denied|connection problem|an error has occurred|session has expired|not allowed to play|not accept players from your country|out of bandwidth|verify you are human|domain name may be for sale|domain is for sale/.test(text)) iframe = 'broken';
     else if (hasCanvas || text.length > 0) iframe = 'ok';
     else iframe = 'broken';
     return { direct_check: iframe === 'broken' ? 'broken' : 'opens', iframe_check: iframe };
