@@ -17,7 +17,8 @@ LLM agents are called only when a script cannot finish the job.
 
 `provider,game_name,game_type,provider_game_code,demo_url,link_status,direct_check,iframe_check,checked_at`
 
-- `link_status`: `link_ready` | `code_guessed` | `no_demo` | `not_released` | `not_found`
+- `link_status`: `link_ready` | `code_guessed` | `no_demo` | `not_released` | `not_found` | `needs_license`
+- `data/raw/slotslaunch.csv` is the owner's licensed Slots Launch export (`needs_license`, no `demo_url`: their links need a signature). Agents do not edit or extend it.
 - `direct_check`, `iframe_check`, `checked_at`: leave `not_checked` / empty. The checker fills them.
 - `demo_url` must start with `https://`.
 - A game's id is derived from `provider` + `provider_game_code`. Do not change either for an existing game, or its embeds break.

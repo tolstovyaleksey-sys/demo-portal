@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-21T11:18Z",
+ "updated": "2026-12-22T00:18Z",
  "providers": [
   {
    "provider": "KA Gaming",
-   "games": 1068,
+   "games": 1109,
    "links": 1068,
    "frame_ok": 0,
    "frame_blocked": 1068,
@@ -12,18 +12,8 @@
    "fail_rate": 1.0
   },
   {
-   "provider": "Play'n GO",
-   "games": 487,
-   "links": 487,
-   "frame_ok": 395,
-   "frame_blocked": 0,
-   "broken": 92,
-   "checked": 487,
-   "fail_rate": 0.189
-  },
-  {
    "provider": "Pragmatic Play",
-   "games": 460,
+   "games": 1002,
    "links": 460,
    "frame_ok": 460,
    "frame_blocked": 0,
@@ -32,38 +22,8 @@
    "fail_rate": 0.0
   },
   {
-   "provider": "BGaming",
-   "games": 360,
-   "links": 333,
-   "frame_ok": 282,
-   "frame_blocked": 30,
-   "broken": 21,
-   "checked": 333,
-   "fail_rate": 0.153
-  },
-  {
-   "provider": "Red Tiger",
-   "games": 357,
-   "links": 357,
-   "frame_ok": 12,
-   "frame_blocked": 0,
-   "broken": 345,
-   "checked": 357,
-   "fail_rate": 0.966
-  },
-  {
-   "provider": "CT Interactive",
-   "games": 339,
-   "links": 339,
-   "frame_ok": 338,
-   "frame_blocked": 0,
-   "broken": 1,
-   "checked": 339,
-   "fail_rate": 0.003
-  },
-  {
    "provider": "Spinomenal",
-   "games": 327,
+   "games": 851,
    "links": 327,
    "frame_ok": 327,
    "frame_blocked": 0,
@@ -72,8 +32,128 @@
    "fail_rate": 0.0
   },
   {
+   "provider": "ABXplay",
+   "games": 709,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Playtech",
+   "games": 704,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Play'n GO",
+   "games": 549,
+   "links": 487,
+   "frame_ok": 395,
+   "frame_blocked": 0,
+   "broken": 92,
+   "checked": 487,
+   "fail_rate": 0.189
+  },
+  {
+   "provider": "Light & Wonder",
+   "games": 529,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Amusnet",
+   "games": 438,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "BGaming",
+   "games": 391,
+   "links": 333,
+   "frame_ok": 282,
+   "frame_blocked": 30,
+   "broken": 21,
+   "checked": 333,
+   "fail_rate": 0.153
+  },
+  {
+   "provider": "Greentube",
+   "games": 382,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Wazdan",
+   "games": 382,
+   "links": 5,
+   "frame_ok": 0,
+   "frame_blocked": 5,
+   "broken": 0,
+   "checked": 5,
+   "fail_rate": 1.0
+  },
+  {
+   "provider": "Red Tiger",
+   "games": 374,
+   "links": 357,
+   "frame_ok": 12,
+   "frame_blocked": 0,
+   "broken": 345,
+   "checked": 357,
+   "fail_rate": 0.966
+  },
+  {
+   "provider": "High 5 Games",
+   "games": 352,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "CT Interactive",
+   "games": 346,
+   "links": 339,
+   "frame_ok": 338,
+   "frame_blocked": 0,
+   "broken": 1,
+   "checked": 339,
+   "fail_rate": 0.003
+  },
+  {
+   "provider": "IGT",
+   "games": 334,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
    "provider": "Evoplay",
-   "games": 272,
+   "games": 320,
    "links": 272,
    "frame_ok": 47,
    "frame_blocked": 158,
@@ -82,28 +162,8 @@
    "fail_rate": 0.827
   },
   {
-   "provider": "Booming Games",
-   "games": 261,
-   "links": 259,
-   "frame_ok": 0,
-   "frame_blocked": 259,
-   "broken": 0,
-   "checked": 259,
-   "fail_rate": 1.0
-  },
-  {
-   "provider": "Hölle Games",
-   "games": 255,
-   "links": 235,
-   "frame_ok": 214,
-   "frame_blocked": 0,
-   "broken": 21,
-   "checked": 235,
-   "fail_rate": 0.089
-  },
-  {
    "provider": "Betsoft",
-   "games": 249,
+   "games": 312,
    "links": 249,
    "frame_ok": 0,
    "frame_blocked": 249,
@@ -112,8 +172,28 @@
    "fail_rate": 1.0
   },
   {
+   "provider": "Hacksaw Gaming",
+   "games": 307,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "GMW",
+   "games": 304,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
    "provider": "NetEnt",
-   "games": 249,
+   "games": 298,
    "links": 240,
    "frame_ok": 240,
    "frame_blocked": 0,
@@ -122,18 +202,28 @@
    "fail_rate": 0.0
   },
   {
-   "provider": "Endorphina",
-   "games": 243,
-   "links": 243,
+   "provider": "TaDa Gaming",
+   "games": 298,
+   "links": 0,
    "frame_ok": 0,
-   "frame_blocked": 243,
+   "frame_blocked": 0,
    "broken": 0,
-   "checked": 243,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Booming Games",
+   "games": 295,
+   "links": 259,
+   "frame_ok": 0,
+   "frame_blocked": 259,
+   "broken": 0,
+   "checked": 259,
    "fail_rate": 1.0
   },
   {
    "provider": "Habanero",
-   "games": 229,
+   "games": 292,
    "links": 229,
    "frame_ok": 229,
    "frame_blocked": 0,
@@ -142,18 +232,28 @@
    "fail_rate": 0.0
   },
   {
-   "provider": "GameArt",
-   "games": 193,
-   "links": 193,
-   "frame_ok": 193,
+   "provider": "MGA",
+   "games": 288,
+   "links": 0,
+   "frame_ok": 0,
    "frame_blocked": 0,
    "broken": 0,
-   "checked": 193,
-   "fail_rate": 0.0
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Stakelogic",
+   "games": 285,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
   },
   {
    "provider": "Kalamba Games",
-   "games": 187,
+   "games": 271,
    "links": 187,
    "frame_ok": 175,
    "frame_blocked": 0,
@@ -162,8 +262,238 @@
    "fail_rate": 0.064
   },
   {
-   "provider": "Hacksaw Gaming",
-   "games": 165,
+   "provider": "Hölle Games",
+   "games": 270,
+   "links": 235,
+   "frame_ok": 214,
+   "frame_blocked": 0,
+   "broken": 21,
+   "checked": 235,
+   "fail_rate": 0.089
+  },
+  {
+   "provider": "Genii",
+   "games": 257,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "RTG Slots",
+   "games": 256,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Endorphina",
+   "games": 251,
+   "links": 243,
+   "frame_ok": 0,
+   "frame_blocked": 243,
+   "broken": 0,
+   "checked": 243,
+   "fail_rate": 1.0
+  },
+  {
+   "provider": "iSoftBet",
+   "games": 251,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "SYNOT Games",
+   "games": 246,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Inspired Gaming",
+   "games": 245,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Amatic",
+   "games": 244,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "1spin4win",
+   "games": 242,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Relax Gaming",
+   "games": 240,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "RubyPlay",
+   "games": 236,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "SpinOro",
+   "games": 230,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Merkur",
+   "games": 228,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "7777 gaming",
+   "games": 218,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Fazi",
+   "games": 213,
+   "links": 121,
+   "frame_ok": 0,
+   "frame_blocked": 121,
+   "broken": 0,
+   "checked": 121,
+   "fail_rate": 1.0
+  },
+  {
+   "provider": "GameArt",
+   "games": 211,
+   "links": 193,
+   "frame_ok": 193,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 193,
+   "fail_rate": 0.0
+  },
+  {
+   "provider": "WorldMatch",
+   "games": 210,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Platipus",
+   "games": 206,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "EGT Digital",
+   "games": 198,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Gamomat",
+   "games": 197,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Rival",
+   "games": 197,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Ainsworth",
+   "games": 193,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Skywind",
+   "games": 188,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Triple Cherry",
+   "games": 184,
    "links": 0,
    "frame_ok": 0,
    "frame_blocked": 0,
@@ -173,7 +503,7 @@
   },
   {
    "provider": "PG Soft",
-   "games": 159,
+   "games": 180,
    "links": 158,
    "frame_ok": 84,
    "frame_blocked": 44,
@@ -182,28 +512,648 @@
    "fail_rate": 0.468
   },
   {
-   "provider": "Fazi",
-   "games": 121,
-   "links": 121,
+   "provider": "Tech4Bet",
+   "games": 180,
+   "links": 0,
    "frame_ok": 0,
-   "frame_blocked": 121,
-   "broken": 0,
-   "checked": 121,
-   "fail_rate": 1.0
-  },
-  {
-   "provider": "Apparat Gaming",
-   "games": 83,
-   "links": 83,
-   "frame_ok": 83,
    "frame_blocked": 0,
    "broken": 0,
-   "checked": 83,
-   "fail_rate": 0.0
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "BF Games",
+   "games": 179,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Eurasian Gaming",
+   "games": 179,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Wizard Games",
+   "games": 179,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Onlyplay",
+   "games": 178,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Mascot Gaming",
+   "games": 177,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "OctoPlay",
+   "games": 173,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "NetGame",
+   "games": 171,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Amigo Gaming",
+   "games": 168,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Swintt",
+   "games": 167,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Elk Studios",
+   "games": 158,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Red Rake Gaming",
+   "games": 157,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "REDSTONE",
+   "games": 156,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "AGT Software",
+   "games": 154,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Iron Dog Studio",
+   "games": 152,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Urgent Games",
+   "games": 152,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Tiptop",
+   "games": 147,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Nolimit City",
+   "games": 144,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "PureRNG",
+   "games": 144,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Yggdrasil",
+   "games": 142,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "PopOK Gaming",
+   "games": 140,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Quickspin",
+   "games": 140,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Nucleus Gaming",
+   "games": 136,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Spadegaming",
+   "games": 135,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "AGS",
+   "games": 134,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Dragon Gaming",
+   "games": 134,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Games Global",
+   "games": 134,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "JDB Gaming",
+   "games": 134,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Barbara Bang",
+   "games": 131,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Capecod Gaming",
+   "games": 131,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Belatra",
+   "games": 129,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Gaming Corps",
+   "games": 128,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Spinberry",
+   "games": 128,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "YGR",
+   "games": 126,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Aspect Gaming",
+   "games": 122,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "PlayStar",
+   "games": 122,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Tom Horn Gaming",
+   "games": 122,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Retro Gaming",
+   "games": 121,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "AvatarUX",
+   "games": 119,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Playson",
+   "games": 119,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Pateplay",
+   "games": 118,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "REEVO",
+   "games": 117,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Slot Factory",
+   "games": 117,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Thunderkick",
+   "games": 116,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Mancala Gaming",
+   "games": 114,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Gaming Realms",
+   "games": 112,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Apollo Games",
+   "games": 107,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Darwin Gaming",
+   "games": 107,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Playnetic",
+   "games": 107,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Zillion Games",
+   "games": 106,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Fugaso",
+   "games": 104,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Arrow's Edge",
+   "games": 103,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Betixon",
+   "games": 103,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Popiplay",
+   "games": 102,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Microgaming",
+   "games": 101,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "UU Slots",
+   "games": 101,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Eyecon",
+   "games": 100,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "RB7",
+   "games": 100,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "ReelPlay",
+   "games": 99,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Caleta Gaming",
+   "games": 98,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Octavian Gaming",
+   "games": 98,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Zeusplay",
+   "games": 98,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Lightning Box Games",
+   "games": 97,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Adell",
+   "games": 95,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
   },
   {
    "provider": "FBMDS",
-   "games": 62,
+   "games": 92,
    "links": 62,
    "frame_ok": 0,
    "frame_blocked": 62,
@@ -212,14 +1162,7794 @@
    "fail_rate": 1.0
   },
   {
-   "provider": "Wazdan",
-   "games": 5,
-   "links": 5,
+   "provider": "Bigpot Gaming",
+   "games": 92,
+   "links": 0,
    "frame_ok": 0,
-   "frame_blocked": 5,
+   "frame_blocked": 0,
    "broken": 0,
-   "checked": 5,
-   "fail_rate": 1.0
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "BT Gaming",
+   "games": 91,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "InOut",
+   "games": 91,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Air Dice",
+   "games": 90,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Push Gaming",
+   "games": 90,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "YOriginal",
+   "games": 90,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Apparat Gaming",
+   "games": 89,
+   "links": 83,
+   "frame_ok": 83,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 83,
+   "fail_rate": 0.0
+  },
+  {
+   "provider": "Big Time Gaming",
+   "games": 89,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Clawbuster",
+   "games": 89,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Dragoon Soft",
+   "games": 89,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Uppercut Gaming",
+   "games": 87,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Askmeslot",
+   "games": 86,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Just for the Win",
+   "games": 86,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Fantasma Games",
+   "games": 85,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "The Better Platform",
+   "games": 85,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Fa Chai",
+   "games": 84,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "ICONIC21",
+   "games": 84,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "KingMidas Games",
+   "games": 84,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Pascal Gaming",
+   "games": 83,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "CasinoWebScripts",
+   "games": 81,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Indigo Magic",
+   "games": 81,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "AWG",
+   "games": 80,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Atomic Slot Lab",
+   "games": 79,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Peter & Sons",
+   "games": 79,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "WGS",
+   "games": 79,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Felix Gaming",
+   "games": 78,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Gaming1",
+   "games": 77,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Penguin King",
+   "games": 77,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "SpinPlay Games",
+   "games": 77,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Vimplay",
+   "games": 77,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Zitro",
+   "games": 77,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Galaxsys",
+   "games": 76,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "R Franco",
+   "games": 76,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "S Gaming",
+   "games": 76,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "GameTimeTec",
+   "games": 75,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "MultiSlot",
+   "games": 75,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Playnet",
+   "games": 75,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "SimplePlay",
+   "games": 75,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Backseat Gaming",
+   "games": 74,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Live22",
+   "games": 73,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Paperclip Gaming",
+   "games": 73,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Yellow Bat",
+   "games": 72,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "ElaGames",
+   "games": 71,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "SmartSoft Gaming",
+   "games": 71,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Pixmove Games",
+   "games": 70,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Advantplay",
+   "games": 67,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Astriona",
+   "games": 67,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Playzia",
+   "games": 67,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "All41Studios",
+   "games": 66,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "TRUE LABS",
+   "games": 66,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Turbo Games",
+   "games": 66,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "4ThePlayer",
+   "games": 65,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Slotmill",
+   "games": 65,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Boomerang Studios",
+   "games": 64,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Lucky Monaco",
+   "games": 64,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Casimi Gaming",
+   "games": 63,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Spin2Win",
+   "games": 62,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Booongo",
+   "games": 61,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Five Men Gaming",
+   "games": 61,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Nextspin",
+   "games": 61,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "OneTouch",
+   "games": 61,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Qora Games",
+   "games": 61,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Catville Games",
+   "games": 60,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "GameBeat",
+   "games": 60,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "ThunderSpin",
+   "games": 60,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Foxium",
+   "games": 59,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Funky Games",
+   "games": 59,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Rogue",
+   "games": 59,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "RAW iGaming",
+   "games": 58,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Slotopia",
+   "games": 57,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Triple Profits Games",
+   "games": 57,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Altente",
+   "games": 56,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "FunTa Gaming",
+   "games": 56,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Phantom Interactive",
+   "games": 56,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "3 Oaks Gaming",
+   "games": 55,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Gamzix",
+   "games": 55,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "NSoft",
+   "games": 55,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Naga Games",
+   "games": 53,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Excellent Reel",
+   "games": 52,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Genesis Gaming",
+   "games": 52,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "NetGaming",
+   "games": 52,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "WMG",
+   "games": 51,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Sunflower Gaming",
+   "games": 50,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Bullshark Games",
+   "games": 49,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Fortune Factory Studios",
+   "games": 49,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Pocket Play",
+   "games": 49,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "PoggiPlay",
+   "games": 49,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "AreaVegas",
+   "games": 48,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Blockr",
+   "games": 48,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Edge Labs",
+   "games": 48,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Gameburger Studios",
+   "games": 48,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Manna Play",
+   "games": 48,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "PearFiction",
+   "games": 48,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Reflex Gaming",
+   "games": 48,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Atlantic Digital",
+   "games": 47,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Champion",
+   "games": 47,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Croco Gaming",
+   "games": 46,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Gemini Gaming",
+   "games": 46,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Massive Studios",
+   "games": 46,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Max Win Gaming",
+   "games": 46,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Nemesis Games Studio",
+   "games": 46,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Wishbone",
+   "games": 46,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Expanse Studios",
+   "games": 45,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Formula Spin",
+   "games": 45,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Northern Lights Gaming",
+   "games": 45,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "PlayBro",
+   "games": 45,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Triple Edge Studios",
+   "games": 45,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Leap Gaming",
+   "games": 44,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Novomatic",
+   "games": 44,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Twist Gaming",
+   "games": 44,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "7Mojos",
+   "games": 43,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Bang Bang Games",
+   "games": 43,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Nazionale Elettronica",
+   "games": 43,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Ready Play Gaming",
+   "games": 43,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Bally Wulff",
+   "games": 42,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Design Works Gaming",
+   "games": 41,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "ESA Gaming",
+   "games": 41,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Jogo Global",
+   "games": 41,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "NowNow Gaming",
+   "games": 41,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Snowborn Games",
+   "games": 41,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Vivid Gaming",
+   "games": 41,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Infinity Dragon Studios",
+   "games": 40,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Jackpot Software",
+   "games": 40,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Slingshot Studios",
+   "games": 40,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Fbastards",
+   "games": 39,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Alchemy Gaming",
+   "games": 38,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "iMoon",
+   "games": 38,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "KK Gaming",
+   "games": 38,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Nocturn Play",
+   "games": 38,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Spin Joy Games",
+   "games": 38,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Win Fast",
+   "games": 38,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "DiJoker",
+   "games": 37,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "DreamPlay",
+   "games": 37,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Gameplay Interactive",
+   "games": 37,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Kendoo",
+   "games": 37,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Elysium Studios",
+   "games": 36,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Enjoy Gaming",
+   "games": 36,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Gold Coin Studios",
+   "games": 36,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Nailed It! Games",
+   "games": 36,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "7Rings Gaming",
+   "games": 35,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Ninja Gaming",
+   "games": 35,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Spearhead Studios",
+   "games": 35,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Armadillo Studios",
+   "games": 34,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Crazy Tooth Studio",
+   "games": 34,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "King Show Games",
+   "games": 34,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Prospect Gaming",
+   "games": 34,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "1x2 Gaming",
+   "games": 33,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Arancita",
+   "games": 33,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "EpicWin",
+   "games": 33,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Gamevy",
+   "games": 33,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Happy Duck",
+   "games": 33,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Hot Rise Games",
+   "games": 33,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Print Studios",
+   "games": 33,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Tinex Games",
+   "games": 33,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "TriaV Gaming",
+   "games": 33,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "18Peaches",
+   "games": 32,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Boldplay",
+   "games": 32,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Revolver Gaming",
+   "games": 32,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "SpinOn",
+   "games": 32,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Aurum Signature Studios",
+   "games": 31,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Oros Gaming",
+   "games": 31,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "TP2 Studio",
+   "games": 31,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Zephyr Slots",
+   "games": 31,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Black Lagoon Games",
+   "games": 30,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "CG Games",
+   "games": 30,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "High Limit Studio",
+   "games": 30,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Jelly",
+   "games": 30,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Koala Games",
+   "games": 30,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Storm Gaming",
+   "games": 30,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Tornado Games",
+   "games": 30,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Witch",
+   "games": 30,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Toucan Royale",
+   "games": 29,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Bulletproof Games",
+   "games": 28,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Million Games",
+   "games": 28,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Soko Games",
+   "games": 28,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Cherry Play",
+   "games": 27,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Four Leaf Gaming",
+   "games": 27,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Just Slots",
+   "games": 27,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Riddec Games",
+   "games": 27,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Tuko Productions",
+   "games": 27,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Wicked Games",
+   "games": 27,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Yolted",
+   "games": 27,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Bubi Studios",
+   "games": 26,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Clutch Gaming",
+   "games": 26,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Colorful Play",
+   "games": 26,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "CQ9 Gaming",
+   "games": 26,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "FlappyBet",
+   "games": 26,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Kajot Games",
+   "games": 26,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Lambda Gaming",
+   "games": 26,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Slot Mart",
+   "games": 26,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Valhalla Slots",
+   "games": 26,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "HeronBYTE",
+   "games": 25,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Lady Luck Games",
+   "games": 25,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Stormcraft Studios",
+   "games": 25,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Switch Studios",
+   "games": 25,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "AbraCadabra",
+   "games": 24,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Degen Studios",
+   "games": 24,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Neko Games",
+   "games": 24,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "AUXO Game",
+   "games": 23,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Coin Machine Gaming",
+   "games": 23,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Espresso Games",
+   "games": 23,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Incredible Technologies",
+   "games": 23,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "KEK Studios",
+   "games": 23,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "NGM Game",
+   "games": 23,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Pixiu Gaming",
+   "games": 23,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Spribe",
+   "games": 23,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "AceRun",
+   "games": 22,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Bolly Studios",
+   "games": 22,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Crash Galaxy",
+   "games": 22,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Gold Leaf Studios",
+   "games": 22,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "LK7",
+   "games": 22,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Shady Lady",
+   "games": 22,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Top Gaming",
+   "games": 22,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "100HP Gaming",
+   "games": 21,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Concept Gaming",
+   "games": 21,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Connective Games",
+   "games": 21,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Consulabs",
+   "games": 21,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Seven ABC",
+   "games": 21,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Spinocchio",
+   "games": 21,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Atlas-V",
+   "games": 20,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Axolotl Games",
+   "games": 20,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Pupool Play",
+   "games": 20,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "The Originals",
+   "games": 20,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Wild Streak Gaming",
+   "games": 20,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Woohoo Games",
+   "games": 20,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Aperion Gaming",
+   "games": 19,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Atomic City",
+   "games": 19,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Bitpunch",
+   "games": 19,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Dynabit Gaming",
+   "games": 19,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Games Inc",
+   "games": 19,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Golden Hero",
+   "games": 19,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "KISS Gaming",
+   "games": 19,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Loki Empire",
+   "games": 19,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Neon Valley Studios",
+   "games": 19,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Ororo",
+   "games": 19,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "PlayEola",
+   "games": 19,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Quickstrike",
+   "games": 19,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "SplitThePot",
+   "games": 19,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Valkyrie Studio",
+   "games": 19,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "CROCO",
+   "games": 18,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Maxxi Labs",
+   "games": 18,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "MEGA 7",
+   "games": 18,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "NeverEnding",
+   "games": 18,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Orbital Gaming",
+   "games": 18,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Playboy",
+   "games": 18,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Rabbit Gaming",
+   "games": 18,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Reactor Games",
+   "games": 18,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Blue Tower Games",
+   "games": 17,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Buck Stakes Entertainment",
+   "games": 17,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "E-Gaming",
+   "games": 17,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "FastSpin",
+   "games": 17,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "KantePlay",
+   "games": 17,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Killswitch",
+   "games": 17,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Kitsune Studios",
+   "games": 17,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Oppi Games",
+   "games": 17,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "REDAGE",
+   "games": 17,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Trifecta Gaming",
+   "games": 17,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Vandal",
+   "games": 17,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Zeros and Ones",
+   "games": 17,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Blitzcrown",
+   "games": 16,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Blue Guru Games",
+   "games": 16,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Creative City",
+   "games": 16,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "FreshPlay",
+   "games": 16,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "INO Games",
+   "games": 16,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Ludo Land",
+   "games": 16,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Pinoy Bet Games",
+   "games": 16,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Solidicon",
+   "games": 16,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Titan Gaming",
+   "games": 16,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Waystar",
+   "games": 16,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "BePlay",
+   "games": 15,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Big Ducking Wings",
+   "games": 15,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Dazaro Gaming",
+   "games": 15,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Golos Games",
+   "games": 15,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Hammer Head Gaming",
+   "games": 15,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Kiwii",
+   "games": 15,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Nobles Gaming",
+   "games": 15,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Powderkeg Studios",
+   "games": 15,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "7ElevenLabs",
+   "games": 14,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Betora Games",
+   "games": 14,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Black Coffee Studios",
+   "games": 14,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Blue Ring Studios",
+   "games": 14,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Crucible Gaming",
+   "games": 14,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Elbet",
+   "games": 14,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Giocaonline",
+   "games": 14,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Golden Spin",
+   "games": 14,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Knucklehead Syndicate",
+   "games": 14,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "OneGame",
+   "games": 14,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "PlayCognito",
+   "games": 14,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Playmer",
+   "games": 14,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Salsa Studio",
+   "games": 14,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Vantix Games",
+   "games": 14,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Wildcat Gaming",
+   "games": 14,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "1fun Games",
+   "games": 13,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Arcadem",
+   "games": 13,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Bluberi",
+   "games": 13,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Darkframe",
+   "games": 13,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Degen Lab",
+   "games": 13,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Delulu Gaming",
+   "games": 13,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Ebaka Games",
+   "games": 13,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Flip Five Gaming",
+   "games": 13,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "HyperionPlay",
+   "games": 13,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "JILI",
+   "games": 13,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Olimp",
+   "games": 13,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Ovryx Gaming",
+   "games": 13,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Panga Games",
+   "games": 13,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Plunger Gaming",
+   "games": 13,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Red Panda",
+   "games": 13,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Trusty Gaming",
+   "games": 13,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Big Daddy Gaming",
+   "games": 12,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Choice Gaming",
+   "games": 12,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Dads of Gambling",
+   "games": 12,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Full Goon Games",
+   "games": 12,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Rinsed Gaming",
+   "games": 12,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Terminal Games",
+   "games": 12,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "The Game Valley",
+   "games": 12,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "VoltPlay",
+   "games": 12,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "AJOY PLAY",
+   "games": 11,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Arcane Pixel",
+   "games": 11,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Automat Classics",
+   "games": 11,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Bad Apple",
+   "games": 11,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Baldazzi",
+   "games": 11,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Bull Gaming",
+   "games": 11,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Darkbyte",
+   "games": 11,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Helio Labs",
+   "games": 11,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "JP",
+   "games": 11,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Luna Studio",
+   "games": 11,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "MEGAFAIR",
+   "games": 11,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Meta Gaming",
+   "games": 11,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Uncrop Games",
+   "games": 11,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "2 By 2 Gaming",
+   "games": 10,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Alea Partners",
+   "games": 10,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Alpha Male Gaming",
+   "games": 10,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Arrr!",
+   "games": 10,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "BetInsight Games",
+   "games": 10,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Bouseland Studio",
+   "games": 10,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Brimvale Games",
+   "games": 10,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Cake",
+   "games": 10,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Charismatic",
+   "games": 10,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Cyber Slot",
+   "games": 10,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Enrich Gaming",
+   "games": 10,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "GameIQ",
+   "games": 10,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Givme Games",
+   "games": 10,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Good Star",
+   "games": 10,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Heaven of 7",
+   "games": 10,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Kaizen",
+   "games": 10,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Lucky Heaven",
+   "games": 10,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Maverix Gaming",
+   "games": 10,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "MiBo Games",
+   "games": 10,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Skeet Gaming",
+   "games": 10,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Thugger",
+   "games": 10,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "0xEdge",
+   "games": 9,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Arc Gaming",
+   "games": 9,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Ballistic Games",
+   "games": 9,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "BDM",
+   "games": 9,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Big Bart Company",
+   "games": 9,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Crownforge",
+   "games": 9,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Evoslot",
+   "games": 9,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Gamecode",
+   "games": 9,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Inkastle Studio",
+   "games": 9,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Macaw Gaming",
+   "games": 9,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Mailas Gaming",
+   "games": 9,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Obscure Studio",
+   "games": 9,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Pinelane Studio",
+   "games": 9,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "R3SPIN",
+   "games": 9,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "SABAPLAY",
+   "games": 9,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Scumbag Studios",
+   "games": 9,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Skillzzgaming",
+   "games": 9,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Talore Labs",
+   "games": 9,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Trigger Button",
+   "games": 9,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Venture Studios",
+   "games": 9,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Web3 Originals",
+   "games": 9,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "YUGO Workshop",
+   "games": 9,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Arcadian Studios",
+   "games": 8,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Art of Spin",
+   "games": 8,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Auravex",
+   "games": 8,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Clean High Studio",
+   "games": 8,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Crazy Billions",
+   "games": 8,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "DedSpin",
+   "games": 8,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Donut Gaming",
+   "games": 8,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "DreamSpin",
+   "games": 8,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Electric Elephant",
+   "games": 8,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "EXCO",
+   "games": 8,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Fennica Gaming",
+   "games": 8,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "HITSqwad",
+   "games": 8,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "MadLab Gaming",
+   "games": 8,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Moose Studios",
+   "games": 8,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Mount Olympus",
+   "games": 8,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Naski Studios",
+   "games": 8,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Neotopia Gaming",
+   "games": 8,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Ornate Square",
+   "games": 8,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "PittaPlus",
+   "games": 8,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Rainfall Gaming",
+   "games": 8,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Shift Gaming",
+   "games": 8,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Slot Machine Design",
+   "games": 8,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "South Street Gaming",
+   "games": 8,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "THNDR",
+   "games": 8,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Volo Gaming",
+   "games": 8,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "XGG",
+   "games": 8,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Xposed Studios",
+   "games": 8,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Asylum Labs",
+   "games": 7,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Aviatrix",
+   "games": 7,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Big Wave Gaming",
+   "games": 7,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Black Rift",
+   "games": 7,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Circular Arrow",
+   "games": 7,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Hammertime Games",
+   "games": 7,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "HungryBear",
+   "games": 7,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Hyper Play",
+   "games": 7,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Oi Studios",
+   "games": 7,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Phantom",
+   "games": 7,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Ricochet",
+   "games": 7,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Savage Gaming",
+   "games": 7,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "T-Nexus",
+   "games": 7,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "The Hood",
+   "games": 7,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Curious Games",
+   "games": 6,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "DLV",
+   "games": 6,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Epic Industries",
+   "games": 6,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Gametech",
+   "games": 6,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "High Noon Studios",
+   "games": 6,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Hip Durian Games",
+   "games": 6,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Jinx Gaming",
+   "games": 6,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "MOFO",
+   "games": 6,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Monstrums",
+   "games": 6,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "PlayGenX",
+   "games": 6,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Posh Monkey Studios",
+   "games": 6,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "PureLabs",
+   "games": 6,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "RCT Gaming",
+   "games": 6,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Real Dealer Studios",
+   "games": 6,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Red Papaya",
+   "games": 6,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Shadduction",
+   "games": 6,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Silverback Gaming",
+   "games": 6,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Suits & Royals",
+   "games": 6,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Sunnie Gaming",
+   "games": 6,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Unwanted Games",
+   "games": 6,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Versatile Gaming",
+   "games": 6,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Widehole Studios",
+   "games": 6,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Wok Gaming",
+   "games": 6,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "ApexWin",
+   "games": 5,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Bellot",
+   "games": 5,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Black Cat Games",
+   "games": 5,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Blackout",
+   "games": 5,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Boldbet Studios",
+   "games": 5,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Coreffect Interactive",
+   "games": 5,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Daedalus",
+   "games": 5,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Epikx",
+   "games": 5,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Fish & Chips",
+   "games": 5,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Games Farm",
+   "games": 5,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "GG Gaming",
+   "games": 5,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Glass Cannon",
+   "games": 5,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Good Times Studios",
+   "games": 5,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Lazy Games",
+   "games": 5,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Leander Games",
+   "games": 5,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Lucky Lunar Studio",
+   "games": 5,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Mad Hat Games",
+   "games": 5,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "No Internet",
+   "games": 5,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Noctev Studios",
+   "games": 5,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Pineapple Play",
+   "games": 5,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Playzido",
+   "games": 5,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Rebel Arcade",
+   "games": 5,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Shitpost Games",
+   "games": 5,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Sidequest Studios",
+   "games": 5,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Slightly Edgy",
+   "games": 5,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Spin Games",
+   "games": 5,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Tangelo Games",
+   "games": 5,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "TopSpin",
+   "games": 5,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Whale House",
+   "games": 5,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Zerplaay Games",
+   "games": 5,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "24Karot",
+   "games": 4,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Ace Roll",
+   "games": 4,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Aurify Gaming",
+   "games": 4,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "AutomaXX",
+   "games": 4,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Bad Dingo",
+   "games": 4,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "BetConstruct",
+   "games": 4,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Bubi Games",
+   "games": 4,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Celery Interactive",
+   "games": 4,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Eeze",
+   "games": 4,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Ethereal Gaming",
+   "games": 4,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Flamingocatz",
+   "games": 4,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Flipluck",
+   "games": 4,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Footgaming",
+   "games": 4,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Gexor Games",
+   "games": 4,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Mad Mammoth Labs",
+   "games": 4,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Magellan Robotech",
+   "games": 4,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Neoplay",
+   "games": 4,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "NewAge Games",
+   "games": 4,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Partyhat Play",
+   "games": 4,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "PlayPearls",
+   "games": 4,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Pulse 8 Studios",
+   "games": 4,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "RapidPlay Games",
+   "games": 4,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Round Circle",
+   "games": 4,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Silverstars Studio",
+   "games": 4,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "TronixZone",
+   "games": 4,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Twin Win Games",
+   "games": 4,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Veno's Studio",
+   "games": 4,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "WHOW Games",
+   "games": 4,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Winfinity",
+   "games": 4,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "916 Gaming",
+   "games": 3,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "AD LUNAM",
+   "games": 3,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Algol Games",
+   "games": 3,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Avents",
+   "games": 3,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Bakoo",
+   "games": 3,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Bao Pop Games",
+   "games": 3,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Barstruck",
+   "games": 3,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Bonditos",
+   "games": 3,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Bragg Games",
+   "games": 3,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Carillon",
+   "games": 3,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Chaos Clinic",
+   "games": 3,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Fable",
+   "games": 3,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "FASTPLAY",
+   "games": 3,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Grim Relic Gaming",
+   "games": 3,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Gumble",
+   "games": 3,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Hypr Studios",
+   "games": 3,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Incredible Gaming",
+   "games": 3,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Linko Studios",
+   "games": 3,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Lucksome",
+   "games": 3,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Minewin",
+   "games": 3,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Mirraculus",
+   "games": 3,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Monolith",
+   "games": 3,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Moonez",
+   "games": 3,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Nocturne Studios",
+   "games": 3,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Oryx Gaming",
+   "games": 3,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "PlayLabs",
+   "games": 3,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Sega Sammy",
+   "games": 3,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Slammer Studios",
+   "games": 3,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Sneaky Slots",
+   "games": 3,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "SpinLab",
+   "games": 3,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Spinova",
+   "games": 3,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "The Darkroot",
+   "games": 3,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Tonistrike",
+   "games": 3,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Twisting Play",
+   "games": 3,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Unicum",
+   "games": 3,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Veniline",
+   "games": 3,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Vital Games",
+   "games": 3,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Wincap Gaming",
+   "games": 3,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "9x16",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Acorn Gaming",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Aloha Gaming",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Apl-Horn",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Appently Gaming",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Atronic",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Bad Habit",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Banana Studios",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "BB Games Ltd",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "BEON Gaming",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Brainrot Sauce",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "BREAD",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Bro Games",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Cataclysm Gaming",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Chaos Theory",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Chatty Labs",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Clover Labs",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Crabz Labz",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Creative Gaming",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Cristaltec",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Devil Lab",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Disco Koala",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Elevation",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Energi",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Enigma Gaming",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "EVGames",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Evil Eddie and the Riggers",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Eye Motion",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Foxhound Games",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Games Lab",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Gaming Gate Studio",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Generous Gaming",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Golden Feather Studios",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "GONG Gaming",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Guy Studio",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Hajar Time",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Half Pixel Studios",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "HC Prod",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Hio Games",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Hold Your Hat",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Infinity Labs",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Irreverent Labs",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Jackpot Labs",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Keyframe Gaming",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Lega Game",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Lotors",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "LuckyPulse",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "M.R.S. Games",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Mad Gain",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Mad Toucan",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "MrSlotty",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Notded",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Ocean Drive Interactive",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Oddspin Games",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "PixelOdds",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "PlayJeux",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Punter Games",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Random State",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Red Desert Games",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Rifer Labs",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Rigged Studios",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Samurai Studio",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Shavi",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Silver Play",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Spingenuity",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Spinmatic",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "SportSlots",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Swipe Games",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Terra Gaming",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Thunderbolt Gaming",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Tropicana Exotic Spins",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Wagercomms",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "White Out",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Xin Gaming",
+   "games": 2,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "0Day Games",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "0xluckylab",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "1 Man Studio",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "1000 Lakes Studios",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "16/12 Games",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "3D Gaming",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "8Rabbits",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "A1 Studio",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Activ",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "AESR Gaming",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "AK Games",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Almost Normal Games",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Alpha",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Animak Gaming",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Approximation",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Arcade Games",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Ashvane",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Astral Forge",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Astrix Gaming",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Ath Games",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Avadrop Games",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Bad Decision Gaming",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Bad Panda Studios",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Billion Studio",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Bolly Games",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Cancat",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Cat Crack",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Catnip Studios",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "CC Games",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Clueless Kangaroo",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Creative Synergy",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Cricket Gaming",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Crownexa Games",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Crownix Studio",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Deadset",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Deep Stake",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "DevPlayGames",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "DGen",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Didi Gaming",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Double Down Gaming",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "DoubleU Games",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Drakkar Gaming",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Dream Creator",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "DreamTech Gaming",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Dynamo Interactive",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Easter Island Studios",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Evil Eye",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Fat Cat",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Felt Gaming",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Fifty Cats",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "FilsGame",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Fine Edge Gaming",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Fired Up",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Flux Gaming",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "FunFair Games",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Future Trash",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "G-SPIN",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Gentry Games",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "GIGA",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Giro Games",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Golden Infinity",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Golden Rock Studios",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Goldenplay",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Greedy Goblins",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Grimforge",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Havana Gaming",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "HDS",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Heroes Gaming",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Hexa Rash",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "High Flyer Games",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Highlight Games",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Horizon Gaming",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Hullabaloo Games",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Hyperdrop",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "ICHIKAKU",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "IMWIW",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Innovecs",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Insert a Penny",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Inverse Gaming",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Ionfall",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Jojo Studio",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Joly Gaming",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Joyful Ace Studios",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Jumbo Technology",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Kiss My Bets",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Lakka Studios",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Leading Edge Design",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Legends",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "LevelUp Gaming",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Liora Games",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Lodestone",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Lollipops",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Lost World Games",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "LT Game",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "MegaJack",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Mercy Labs",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "MetaGU",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "MikoApps",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Mirror Image Gaming",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Mutuel Play",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Mythrix Gaming",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Nano Gaming",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Naughty Reels",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Nitro Games",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Noclip",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Northstar Gaming",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Ocean Drive Partners",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "ODDWIN Studios",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Odyssey Labs",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Offgrid",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Old Skool Studios",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "OMI Gaming",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Openhand Gaming",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Passq",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Pelegra Games",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Plank Gaming",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Play'n Chill",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Plebeans",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Proprietary Games",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Rabcat",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Random Games",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Rapid Games",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Rat Hole Reels",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Realize Gaming",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Reload Gaming",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "RenderPlay",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "ReSkin Games",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Rising Digital",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Rooftop Gaming",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Royal Slot Gaming",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Rubber Duck Gaming",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Schnulu Games",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Shockwave Gaming",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Sigma Gaming",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Similar Games",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Skygaming",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Skyrocket Studios",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Spin 4 Fun",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Spin Slaughter",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "SpinForge Play",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Spinner Labs",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Spinning Whale",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Sspilot",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Starfall X Games",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Stitch & Glitch Studio",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Strawberry Lemonade",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Syntora Games",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Taptic",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "The Games Company",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Tieda3",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Titanforge Studios",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "TokaCity",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Tower Forge Gaming",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Traumatic Play",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Trendyblast Gaming",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "UROC Studios",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Velora Labs",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Void Studios",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Volatility Labs",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Voltbite",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "W Gaming",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Wade Forge",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Whistle Gaming",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "White Hat Studios",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "WhyNot Games",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Wild Moose Gaming",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Winvora Studios",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Wundermachine",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "XUP",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Yurimellow",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Zeroedge Studios",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
+  },
+  {
+   "provider": "Zetlo Studio",
+   "games": 1,
+   "links": 0,
+   "frame_ok": 0,
+   "frame_blocked": 0,
+   "broken": 0,
+   "checked": 0,
+   "fail_rate": null
   }
  ]
 }

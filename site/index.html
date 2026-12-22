@@ -98,7 +98,7 @@ td.num{text-align:right;font-variant-numeric:tabular-nums}
 
   <section class="stripe-off" id="s-none">
     <div class="head"><h2>Без демо</h2><span class="count" data-count></span>
-      <p>По данным провайдера демо нет или игра еще не вышла.</p></div>
+      <p>Демо нет, игра еще не вышла или она доступна только через Slots Launch (нужна подписанная ссылка).</p></div>
     <div class="scroll" data-body></div>
   </section>
 
@@ -117,6 +117,7 @@ function parseCSV(t){const rows=[];let row=[],cur='',q=false;for(let i=0;i<t.len
 function toCSV(list,cols){const e=v=>/[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v;return [cols.join(',')].concat(list.map(r=>cols.map(c=>e(r[c]||'')).join(','))).join('\n')+'\n'}
 function el(tag,cls,text){const n=document.createElement(tag);if(cls)n.className=cls;if(text!=null)n.textContent=text;return n}
 const COLS=['provider','game_name','game_type','provider_game_code','demo_url','link_status','direct_check','iframe_check','checked_at'];
+const PAGE=200; // rows added per click, the catalog is too long to draw at once
 let DATA=[],PROV=[];
 const group=r=>r.iframe_check==='ok'?'frame':(r.demo_url?'link':'none');
 const noteOf=r=>{
@@ -124,6 +125,7 @@ const noteOf=r=>{
   if(r.iframe_check==='blocked')return['off','фрейм запрещен'];
   if(r.link_status==='no_demo')return['off','демо нет'];
   if(r.link_status==='not_released')return['off','еще не вышла'];
+  if(r.link_status==='needs_license')return['off','только через Slots Launch'];
   if(r.direct_check==='opens')return['ok','открывается напрямую'];
   return['wait','не проверена'];
 };
@@ -134,11 +136,14 @@ function table(list,withUrl){
   const t=el('table'),tr=el('tr');
   ['Провайдер','Игра','Код игры'].concat(withUrl?['Демо-ссылка']:[]).concat(['Статус','Проверено']).forEach(h=>tr.append(el('th',null,h)));
   const th=el('thead');th.append(tr);t.append(th);const b=el('tbody');
-  for(const r of list){const row=el('tr');
+  const add=()=>{for(const r of list.slice(b.rows.length,b.rows.length+PAGE)){const row=el('tr');
     row.append(el('td',null,r.provider),el('td',null,r.game_name),el('td','code',r.provider_game_code));
     if(withUrl){const td=el('td','url');if(/^https:\/\//.test(r.demo_url)){const a=el('a',null,r.demo_url);a.href=r.demo_url;a.rel='noopener';td.append(a)}row.append(td)}
-    const [k,txt]=noteOf(r);const s=el('td');s.append(el('span','pill '+k,txt));row.append(s,el('td',null,r.checked_at||''));b.append(row)}
-  t.append(b);return t}
+    const [k,txt]=noteOf(r);const s=el('td');s.append(el('span','pill '+k,txt));row.append(s,el('td',null,r.checked_at||''));b.append(row)}};
+  add();t.append(b);if(list.length<=PAGE)return t;
+  const w=el('div'),more=el('button','ghost');w.append(t,more);
+  const label=()=>{const left=list.length-b.rows.length;more.hidden=left<=0;more.textContent='Показать еще (осталось '+left.toLocaleString('ru-RU')+')'};
+  more.addEventListener('click',()=>{add();label()});label();return w}
 function fill(id,list,withUrl){const s=$(id);s.querySelector('[data-count]').textContent=list.length.toLocaleString('ru-RU');
   const body=s.querySelector('[data-body]');body.replaceChildren(table(list,withUrl))}
 function render(){const f=filtered();
