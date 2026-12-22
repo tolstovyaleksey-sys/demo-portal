@@ -1,6 +1,6 @@
 # Report 2026-12-22
 
-Games: 39495 | links: 5907 | checked in frame: 5907 | open in frame: 3080 | blocked: 2237 | broken: 590
+Games: 39495 | links: 5907 | checked in frame: 5907 | open in frame: 3078 | blocked: 2239 | broken: 590
 
 ## Needs repair
 
@@ -24,7 +24,7 @@ Games: 39495 | links: 5907 | checked in frame: 5907 | open in frame: 3080 | bloc
 | Play'n GO | 549 | 487 | 487 | 395 | 0 | 92 |
 | Light & Wonder | 529 | 0 | 0 | 0 | 0 | 0 |
 | Amusnet | 438 | 0 | 0 | 0 | 0 | 0 |
-| BGaming | 391 | 333 | 333 | 282 | 30 | 21 |
+| BGaming | 391 | 333 | 333 | 280 | 32 | 21 |
 | Greentube | 382 | 0 | 0 | 0 | 0 | 0 |
 | Wazdan | 382 | 5 | 5 | 0 | 0 | 5 |
 | Red Tiger | 374 | 357 | 357 | 12 | 0 | 345 |

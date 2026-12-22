@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T01:53Z",
+ "updated": "2026-12-22T10:56Z",
  "providers": [
   {
    "provider": "KA Gaming",
@@ -85,11 +85,11 @@
    "provider": "BGaming",
    "games": 391,
    "links": 333,
-   "frame_ok": 282,
-   "frame_blocked": 30,
+   "frame_ok": 280,
+   "frame_blocked": 32,
    "broken": 21,
    "checked": 333,
-   "fail_rate": 0.153
+   "fail_rate": 0.159
   },
   {
    "provider": "Greentube",
