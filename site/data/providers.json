@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T14:13Z",
+ "updated": "2026-12-22T14:50Z",
  "providers": [
   {
    "provider": "KA Gaming",
@@ -95,11 +95,11 @@
    "provider": "BGaming",
    "games": 393,
    "links": 338,
-   "frame_ok": 280,
+   "frame_ok": 285,
    "frame_blocked": 0,
    "broken": 21,
-   "checked": 301,
-   "fail_rate": 0.07
+   "checked": 306,
+   "fail_rate": 0.069
   },
   {
    "provider": "Greentube",
@@ -185,11 +185,11 @@
    "provider": "Stakelogic",
    "games": 307,
    "links": 183,
-   "frame_ok": 0,
+   "frame_ok": 174,
    "frame_blocked": 0,
-   "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "broken": 2,
+   "checked": 176,
+   "fail_rate": 0.011
   },
   {
    "provider": "Hacksaw Gaming",
@@ -285,10 +285,10 @@
    "provider": "RubyPlay",
    "games": 261,
    "links": 220,
-   "frame_ok": 2,
+   "frame_ok": 220,
    "frame_blocked": 0,
    "broken": 0,
-   "checked": 2,
+   "checked": 220,
    "fail_rate": 0.0
   },
   {
@@ -315,10 +315,10 @@
    "provider": "EGT Digital",
    "games": 253,
    "links": 234,
-   "frame_ok": 200,
+   "frame_ok": 234,
    "frame_blocked": 0,
    "broken": 0,
-   "checked": 200,
+   "checked": 234,
    "fail_rate": 0.0
   },
   {
@@ -515,11 +515,11 @@
    "provider": "Gaming Realms",
    "games": 183,
    "links": 156,
-   "frame_ok": 0,
+   "frame_ok": 149,
    "frame_blocked": 0,
-   "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "broken": 7,
+   "checked": 156,
+   "fail_rate": 0.045
   },
   {
    "provider": "Urgent Games",
@@ -585,11 +585,11 @@
    "provider": "Onlyplay",
    "games": 178,
    "links": 12,
-   "frame_ok": 0,
+   "frame_ok": 12,
    "frame_blocked": 0,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 12,
+   "fail_rate": 0.0
   },
   {
    "provider": "Mascot Gaming",
@@ -625,11 +625,11 @@
    "provider": "Red Rake Gaming",
    "games": 170,
    "links": 156,
-   "frame_ok": 0,
+   "frame_ok": 156,
    "frame_blocked": 0,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 156,
+   "fail_rate": 0.0
   },
   {
    "provider": "Amigo Gaming",
@@ -645,11 +645,11 @@
    "provider": "Elk Studios",
    "games": 167,
    "links": 119,
-   "frame_ok": 0,
+   "frame_ok": 118,
    "frame_blocked": 0,
-   "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "broken": 1,
+   "checked": 119,
+   "fail_rate": 0.008
   },
   {
    "provider": "Nucleus Gaming",
@@ -675,11 +675,11 @@
    "provider": "Nolimit City",
    "games": 164,
    "links": 144,
-   "frame_ok": 0,
+   "frame_ok": 144,
    "frame_blocked": 0,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 144,
+   "fail_rate": 0.0
   },
   {
    "provider": "Dragon Gaming",
@@ -725,11 +725,11 @@
    "provider": "Caleta Gaming",
    "games": 150,
    "links": 142,
-   "frame_ok": 0,
-   "frame_blocked": 0,
+   "frame_ok": 141,
+   "frame_blocked": 1,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 142,
+   "fail_rate": 0.007
   },
   {
    "provider": "Tiptop",
@@ -985,11 +985,11 @@
    "provider": "Fugaso",
    "games": 109,
    "links": 18,
-   "frame_ok": 0,
+   "frame_ok": 18,
    "frame_blocked": 0,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 18,
+   "fail_rate": 0.0
   },
   {
    "provider": "Popiplay",
@@ -1085,11 +1085,11 @@
    "provider": "Fantasma Games",
    "games": 100,
    "links": 70,
-   "frame_ok": 0,
+   "frame_ok": 69,
    "frame_blocked": 0,
-   "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "broken": 1,
+   "checked": 70,
+   "fail_rate": 0.014
   },
   {
    "provider": "Eyecon",
@@ -1385,11 +1385,11 @@
    "provider": "SmartSoft Gaming",
    "games": 79,
    "links": 69,
-   "frame_ok": 0,
+   "frame_ok": 69,
    "frame_blocked": 0,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 69,
+   "fail_rate": 0.0
   },
   {
    "provider": "Atomic Slot Lab",
@@ -1485,11 +1485,11 @@
    "provider": "ElaGames",
    "games": 76,
    "links": 70,
-   "frame_ok": 0,
+   "frame_ok": 70,
    "frame_blocked": 0,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 70,
+   "fail_rate": 0.0
   },
   {
    "provider": "Galaxsys",
@@ -1675,11 +1675,11 @@
    "provider": "4ThePlayer",
    "games": 65,
    "links": 4,
-   "frame_ok": 0,
+   "frame_ok": 4,
    "frame_blocked": 0,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 4,
+   "fail_rate": 0.0
   },
   {
    "provider": "Slotmill",
@@ -2555,11 +2555,11 @@
    "provider": "Spearhead Studios",
    "games": 35,
    "links": 24,
-   "frame_ok": 0,
+   "frame_ok": 24,
    "frame_blocked": 0,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 24,
+   "fail_rate": 0.0
   },
   {
    "provider": "7Rings Gaming",
@@ -2585,31 +2585,31 @@
    "provider": "Boldplay",
    "games": 34,
    "links": 12,
-   "frame_ok": 0,
+   "frame_ok": 12,
    "frame_blocked": 0,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 12,
+   "fail_rate": 0.0
   },
   {
    "provider": "Armadillo Studios",
    "games": 34,
    "links": 27,
-   "frame_ok": 0,
+   "frame_ok": 26,
    "frame_blocked": 0,
-   "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "broken": 1,
+   "checked": 27,
+   "fail_rate": 0.037
   },
   {
    "provider": "Revolver Gaming",
    "games": 34,
    "links": 34,
-   "frame_ok": 0,
+   "frame_ok": 34,
    "frame_blocked": 0,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 34,
+   "fail_rate": 0.0
   },
   {
    "provider": "Crazy Tooth Studio",
@@ -3855,11 +3855,11 @@
    "provider": "Powderkeg Studios",
    "games": 15,
    "links": 10,
-   "frame_ok": 0,
+   "frame_ok": 3,
    "frame_blocked": 0,
-   "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "broken": 7,
+   "checked": 10,
+   "fail_rate": 0.7
   },
   {
    "provider": "BePlay",

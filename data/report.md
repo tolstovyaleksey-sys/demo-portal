@@ -1,18 +1,15 @@
 # Report 2026-12-22
 
-Games: 39851 | links: 7980 | checked in frame: 7407 | open in frame: 4538 | blocked: 2273 | broken: 596
+Games: 40111 | links: 9349 | checked in frame: 8083 | open in frame: 5929 | blocked: 1561 | broken: 593
 
 ## Needs repair
 
 - KA Gaming: 100% of 1068 failed
 - Red Tiger: 97% of 357 failed
-- Evoplay: 83% of 272 failed
+- Evoplay: 59% of 114 failed
 - Betsoft: 100% of 249 failed
-- Booming Games: 100% of 259 failed
 - Endorphina: 100% of 243 failed
-- Fazi: 100% of 121 failed
-- PG Soft: 44% of 158 failed
-- FBMDS: 100% of 62 failed
+- Powderkeg Studios: 70% of 10 failed
 
 | Provider | Games | Links | Checked | Open | Blocked | Broken |
 |---|---|---|---|---|---|---|
@@ -24,30 +21,30 @@ Games: 39851 | links: 7980 | checked in frame: 7407 | open in frame: 4538 | bloc
 | Play'n GO | 549 | 487 | 487 | 395 | 0 | 92 |
 | Light & Wonder | 529 | 0 | 0 | 0 | 0 | 0 |
 | Amusnet | 438 | 0 | 0 | 0 | 0 | 0 |
-| BGaming | 391 | 333 | 333 | 280 | 32 | 21 |
+| Wazdan | 407 | 268 | 5 | 0 | 0 | 5 |
+| BGaming | 393 | 338 | 306 | 285 | 0 | 21 |
 | Greentube | 382 | 0 | 0 | 0 | 0 | 0 |
-| Wazdan | 382 | 5 | 5 | 0 | 0 | 5 |
 | Red Tiger | 374 | 357 | 357 | 12 | 0 | 345 |
 | High 5 Games | 352 | 0 | 0 | 0 | 0 | 0 |
 | CT Interactive | 346 | 339 | 339 | 338 | 0 | 1 |
 | IGT | 334 | 0 | 0 | 0 | 0 | 0 |
-| Evoplay | 320 | 272 | 272 | 47 | 158 | 67 |
+| Evoplay | 320 | 272 | 114 | 47 | 0 | 67 |
 | Betsoft | 312 | 249 | 249 | 0 | 249 | 0 |
 | 1spin4win | 308 | 241 | 241 | 241 | 0 | 0 |
+| Stakelogic | 307 | 183 | 176 | 174 | 0 | 2 |
 | Hacksaw Gaming | 307 | 0 | 0 | 0 | 0 | 0 |
 | GMW | 304 | 0 | 0 | 0 | 0 | 0 |
 | NetEnt | 298 | 240 | 240 | 240 | 0 | 0 |
 | TaDa Gaming | 298 | 0 | 0 | 0 | 0 | 0 |
-| Booming Games | 295 | 259 | 259 | 0 | 259 | 0 |
+| Booming Games | 295 | 259 | 0 | 0 | 0 | 0 |
 | Habanero | 292 | 229 | 229 | 229 | 0 | 0 |
 | MGA | 288 | 0 | 0 | 0 | 0 | 0 |
-| Stakelogic | 285 | 0 | 0 | 0 | 0 | 0 |
 | Kalamba Games | 271 | 187 | 187 | 175 | 0 | 12 |
 | Hölle Games | 270 | 235 | 235 | 219 | 0 | 16 |
-| RubyPlay | 261 | 220 | 2 | 2 | 0 | 0 |
+| RubyPlay | 261 | 220 | 220 | 220 | 0 | 0 |
 | Genii | 257 | 0 | 0 | 0 | 0 | 0 |
 | RTG Slots | 256 | 0 | 0 | 0 | 0 | 0 |
-| EGT Digital | 253 | 234 | 234 | 200 | 34 | 0 |
+| EGT Digital | 253 | 234 | 234 | 234 | 0 | 0 |
 | Endorphina | 251 | 243 | 243 | 0 | 243 | 0 |
 | iSoftBet | 251 | 0 | 0 | 0 | 0 | 0 |
 | SYNOT Games | 246 | 0 | 0 | 0 | 0 | 0 |
@@ -58,7 +55,7 @@ Games: 39851 | links: 7980 | checked in frame: 7407 | open in frame: 4538 | bloc
 | SpinOro | 230 | 0 | 0 | 0 | 0 | 0 |
 | Merkur | 228 | 0 | 0 | 0 | 0 | 0 |
 | 7777 gaming | 218 | 0 | 0 | 0 | 0 | 0 |
-| Fazi | 213 | 121 | 121 | 0 | 121 | 0 |
+| Fazi | 213 | 121 | 0 | 0 | 0 | 0 |
 | Platipus | 211 | 177 | 177 | 177 | 0 | 0 |
 | GameArt | 211 | 193 | 193 | 193 | 0 | 0 |
 | WorldMatch | 210 | 0 | 0 | 0 | 0 | 0 |
@@ -67,28 +64,30 @@ Games: 39851 | links: 7980 | checked in frame: 7407 | open in frame: 4538 | bloc
 | Ainsworth | 193 | 0 | 0 | 0 | 0 | 0 |
 | Skywind | 188 | 0 | 0 | 0 | 0 | 0 |
 | Triple Cherry | 184 | 0 | 0 | 0 | 0 | 0 |
+| Gaming Realms | 183 | 156 | 156 | 149 | 0 | 7 |
 | Urgent Games | 182 | 165 | 0 | 0 | 0 | 0 |
-| PG Soft | 180 | 158 | 158 | 89 | 47 | 22 |
+| PG Soft | 180 | 0 | 0 | 0 | 0 | 0 |
 | Tech4Bet | 180 | 0 | 0 | 0 | 0 | 0 |
 | BF Games | 179 | 0 | 0 | 0 | 0 | 0 |
 | Eurasian Gaming | 179 | 0 | 0 | 0 | 0 | 0 |
 | Wizard Games | 179 | 0 | 0 | 0 | 0 | 0 |
-| Onlyplay | 178 | 0 | 0 | 0 | 0 | 0 |
+| Onlyplay | 178 | 12 | 12 | 12 | 0 | 0 |
 | Mascot Gaming | 177 | 0 | 0 | 0 | 0 | 0 |
+| Swintt | 176 | 9 | 0 | 0 | 0 | 0 |
 | NetGame | 171 | 0 | 0 | 0 | 0 | 0 |
+| Red Rake Gaming | 170 | 156 | 156 | 156 | 0 | 0 |
 | Amigo Gaming | 168 | 0 | 0 | 0 | 0 | 0 |
+| Elk Studios | 167 | 119 | 119 | 118 | 0 | 1 |
 | Nucleus Gaming | 167 | 151 | 151 | 151 | 0 | 0 |
 | PopOK Gaming | 167 | 144 | 144 | 144 | 0 | 0 |
-| Swintt | 167 | 0 | 0 | 0 | 0 | 0 |
-| Elk Studios | 158 | 0 | 0 | 0 | 0 | 0 |
-| Red Rake Gaming | 157 | 0 | 0 | 0 | 0 | 0 |
+| Nolimit City | 164 | 144 | 144 | 144 | 0 | 0 |
 | Dragon Gaming | 156 | 125 | 125 | 124 | 0 | 1 |
 | REDSTONE | 156 | 0 | 0 | 0 | 0 | 0 |
 | AGT Software | 154 | 0 | 0 | 0 | 0 | 0 |
 | Iron Dog Studio | 152 | 0 | 0 | 0 | 0 | 0 |
+| Caleta Gaming | 150 | 142 | 142 | 141 | 1 | 0 |
 | Tiptop | 147 | 0 | 0 | 0 | 0 | 0 |
 | Quickspin | 145 | 128 | 128 | 128 | 0 | 0 |
-| Nolimit City | 144 | 0 | 0 | 0 | 0 | 0 |
 | PureRNG | 144 | 0 | 0 | 0 | 0 | 0 |
 | Yggdrasil | 142 | 0 | 0 | 0 | 0 | 0 |
 | Gaming Corps | 136 | 30 | 30 | 30 | 0 | 0 |
@@ -112,26 +111,25 @@ Games: 39851 | links: 7980 | checked in frame: 7407 | open in frame: 4538 | bloc
 | Slot Factory | 117 | 0 | 0 | 0 | 0 | 0 |
 | Thunderkick | 116 | 0 | 0 | 0 | 0 | 0 |
 | Mancala Gaming | 114 | 0 | 0 | 0 | 0 | 0 |
-| Gaming Realms | 112 | 0 | 0 | 0 | 0 | 0 |
+| Fugaso | 109 | 18 | 18 | 18 | 0 | 0 |
 | Popiplay | 109 | 95 | 95 | 95 | 0 | 0 |
 | Apollo Games | 107 | 0 | 0 | 0 | 0 | 0 |
 | Darwin Gaming | 107 | 0 | 0 | 0 | 0 | 0 |
 | Playnetic | 107 | 0 | 0 | 0 | 0 | 0 |
 | Zillion Games | 106 | 0 | 0 | 0 | 0 | 0 |
-| Fugaso | 104 | 0 | 0 | 0 | 0 | 0 |
 | Arrow's Edge | 103 | 0 | 0 | 0 | 0 | 0 |
 | Betixon | 103 | 0 | 0 | 0 | 0 | 0 |
 | Microgaming | 101 | 0 | 0 | 0 | 0 | 0 |
 | UU Slots | 101 | 0 | 0 | 0 | 0 | 0 |
+| Fantasma Games | 100 | 70 | 70 | 69 | 0 | 1 |
 | Eyecon | 100 | 0 | 0 | 0 | 0 | 0 |
 | RB7 | 100 | 0 | 0 | 0 | 0 | 0 |
 | ReelPlay | 99 | 0 | 0 | 0 | 0 | 0 |
-| Caleta Gaming | 98 | 0 | 0 | 0 | 0 | 0 |
 | Octavian Gaming | 98 | 0 | 0 | 0 | 0 | 0 |
 | Zeusplay | 98 | 0 | 0 | 0 | 0 | 0 |
 | Lightning Box Games | 97 | 0 | 0 | 0 | 0 | 0 |
 | Adell | 95 | 0 | 0 | 0 | 0 | 0 |
-| FBMDS | 92 | 62 | 62 | 0 | 62 | 0 |
+| FBMDS | 92 | 62 | 0 | 0 | 0 | 0 |
 | Bigpot Gaming | 92 | 0 | 0 | 0 | 0 | 0 |
 | BT Gaming | 91 | 0 | 0 | 0 | 0 | 0 |
 | InOut | 91 | 0 | 0 | 0 | 0 | 0 |
@@ -145,7 +143,6 @@ Games: 39851 | links: 7980 | checked in frame: 7407 | open in frame: 4538 | bloc
 | Uppercut Gaming | 87 | 0 | 0 | 0 | 0 | 0 |
 | Askmeslot | 86 | 0 | 0 | 0 | 0 | 0 |
 | Just for the Win | 86 | 0 | 0 | 0 | 0 | 0 |
-| Fantasma Games | 85 | 0 | 0 | 0 | 0 | 0 |
 | The Better Platform | 85 | 0 | 0 | 0 | 0 | 0 |
 | Fa Chai | 84 | 0 | 0 | 0 | 0 | 0 |
 | ICONIC21 | 84 | 0 | 0 | 0 | 0 | 0 |
@@ -154,7 +151,7 @@ Games: 39851 | links: 7980 | checked in frame: 7407 | open in frame: 4538 | bloc
 | CasinoWebScripts | 81 | 0 | 0 | 0 | 0 | 0 |
 | Indigo Magic | 81 | 0 | 0 | 0 | 0 | 0 |
 | AWG | 80 | 0 | 0 | 0 | 0 | 0 |
-| SmartSoft Gaming | 79 | 69 | 0 | 0 | 0 | 0 |
+| SmartSoft Gaming | 79 | 69 | 69 | 69 | 0 | 0 |
 | Atomic Slot Lab | 79 | 0 | 0 | 0 | 0 | 0 |
 | Peter & Sons | 79 | 0 | 0 | 0 | 0 | 0 |
 | WGS | 79 | 0 | 0 | 0 | 0 | 0 |
@@ -164,6 +161,7 @@ Games: 39851 | links: 7980 | checked in frame: 7407 | open in frame: 4538 | bloc
 | SpinPlay Games | 77 | 0 | 0 | 0 | 0 | 0 |
 | Vimplay | 77 | 0 | 0 | 0 | 0 | 0 |
 | Zitro | 77 | 0 | 0 | 0 | 0 | 0 |
+| ElaGames | 76 | 70 | 70 | 70 | 0 | 0 |
 | Galaxsys | 76 | 0 | 0 | 0 | 0 | 0 |
 | R Franco | 76 | 0 | 0 | 0 | 0 | 0 |
 | S Gaming | 76 | 0 | 0 | 0 | 0 | 0 |
@@ -171,19 +169,18 @@ Games: 39851 | links: 7980 | checked in frame: 7407 | open in frame: 4538 | bloc
 | MultiSlot | 75 | 0 | 0 | 0 | 0 | 0 |
 | Playnet | 75 | 0 | 0 | 0 | 0 | 0 |
 | SimplePlay | 75 | 0 | 0 | 0 | 0 | 0 |
+| TRUE LABS | 74 | 69 | 0 | 0 | 0 | 0 |
 | Backseat Gaming | 74 | 0 | 0 | 0 | 0 | 0 |
 | Live22 | 73 | 0 | 0 | 0 | 0 | 0 |
 | Paperclip Gaming | 73 | 0 | 0 | 0 | 0 | 0 |
 | Yellow Bat | 72 | 0 | 0 | 0 | 0 | 0 |
-| ElaGames | 71 | 0 | 0 | 0 | 0 | 0 |
 | Pixmove Games | 70 | 0 | 0 | 0 | 0 | 0 |
 | Advantplay | 67 | 0 | 0 | 0 | 0 | 0 |
 | Astriona | 67 | 0 | 0 | 0 | 0 | 0 |
 | Playzia | 67 | 0 | 0 | 0 | 0 | 0 |
 | All41Studios | 66 | 0 | 0 | 0 | 0 | 0 |
-| TRUE LABS | 66 | 0 | 0 | 0 | 0 | 0 |
 | Turbo Games | 66 | 0 | 0 | 0 | 0 | 0 |
-| 4ThePlayer | 65 | 0 | 0 | 0 | 0 | 0 |
+| 4ThePlayer | 65 | 4 | 4 | 4 | 0 | 0 |
 | Slotmill | 65 | 0 | 0 | 0 | 0 | 0 |
 | Boomerang Studios | 64 | 0 | 0 | 0 | 0 | 0 |
 | Lucky Monaco | 64 | 0 | 0 | 0 | 0 | 0 |
@@ -271,10 +268,12 @@ Games: 39851 | links: 7980 | checked in frame: 7407 | open in frame: 4538 | bloc
 | Enjoy Gaming | 36 | 0 | 0 | 0 | 0 | 0 |
 | Gold Coin Studios | 36 | 0 | 0 | 0 | 0 | 0 |
 | Nailed It! Games | 36 | 0 | 0 | 0 | 0 | 0 |
+| Spearhead Studios | 35 | 24 | 24 | 24 | 0 | 0 |
 | 7Rings Gaming | 35 | 0 | 0 | 0 | 0 | 0 |
 | Ninja Gaming | 35 | 0 | 0 | 0 | 0 | 0 |
-| Spearhead Studios | 35 | 0 | 0 | 0 | 0 | 0 |
-| Armadillo Studios | 34 | 0 | 0 | 0 | 0 | 0 |
+| Boldplay | 34 | 12 | 12 | 12 | 0 | 0 |
+| Armadillo Studios | 34 | 27 | 27 | 26 | 0 | 1 |
+| Revolver Gaming | 34 | 34 | 34 | 34 | 0 | 0 |
 | Crazy Tooth Studio | 34 | 0 | 0 | 0 | 0 | 0 |
 | King Show Games | 34 | 0 | 0 | 0 | 0 | 0 |
 | Prospect Gaming | 34 | 0 | 0 | 0 | 0 | 0 |
@@ -288,8 +287,6 @@ Games: 39851 | links: 7980 | checked in frame: 7407 | open in frame: 4538 | bloc
 | Tinex Games | 33 | 0 | 0 | 0 | 0 | 0 |
 | TriaV Gaming | 33 | 0 | 0 | 0 | 0 | 0 |
 | 18Peaches | 32 | 0 | 0 | 0 | 0 | 0 |
-| Boldplay | 32 | 0 | 0 | 0 | 0 | 0 |
-| Revolver Gaming | 32 | 0 | 0 | 0 | 0 | 0 |
 | SpinOn | 32 | 0 | 0 | 0 | 0 | 0 |
 | Aurum Signature Studios | 31 | 0 | 0 | 0 | 0 | 0 |
 | Oros Gaming | 31 | 0 | 0 | 0 | 0 | 0 |
@@ -401,6 +398,7 @@ Games: 39851 | links: 7980 | checked in frame: 7407 | open in frame: 4538 | bloc
 | Solidicon | 16 | 0 | 0 | 0 | 0 | 0 |
 | Titan Gaming | 16 | 0 | 0 | 0 | 0 | 0 |
 | Waystar | 16 | 0 | 0 | 0 | 0 | 0 |
+| Powderkeg Studios | 15 | 10 | 10 | 3 | 0 | 7 |
 | BePlay | 15 | 0 | 0 | 0 | 0 | 0 |
 | Big Ducking Wings | 15 | 0 | 0 | 0 | 0 | 0 |
 | Dazaro Gaming | 15 | 0 | 0 | 0 | 0 | 0 |
@@ -408,7 +406,6 @@ Games: 39851 | links: 7980 | checked in frame: 7407 | open in frame: 4538 | bloc
 | Hammer Head Gaming | 15 | 0 | 0 | 0 | 0 | 0 |
 | Kiwii | 15 | 0 | 0 | 0 | 0 | 0 |
 | Nobles Gaming | 15 | 0 | 0 | 0 | 0 | 0 |
-| Powderkeg Studios | 15 | 0 | 0 | 0 | 0 | 0 |
 | 7ElevenLabs | 14 | 0 | 0 | 0 | 0 | 0 |
 | Betora Games | 14 | 0 | 0 | 0 | 0 | 0 |
 | Black Coffee Studios | 14 | 0 | 0 | 0 | 0 | 0 |

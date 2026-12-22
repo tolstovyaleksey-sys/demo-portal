@@ -11,8 +11,8 @@
  },
  {
   "provider": "Evoplay",
-  "fail_rate": 0.827,
-  "checked": 272
+  "fail_rate": 0.588,
+  "checked": 114
  },
  {
   "provider": "Betsoft",
@@ -20,28 +20,13 @@
   "checked": 249
  },
  {
-  "provider": "Booming Games",
-  "fail_rate": 1.0,
-  "checked": 259
- },
- {
   "provider": "Endorphina",
   "fail_rate": 1.0,
   "checked": 243
  },
  {
-  "provider": "Fazi",
-  "fail_rate": 1.0,
-  "checked": 121
- },
- {
-  "provider": "PG Soft",
-  "fail_rate": 0.437,
-  "checked": 158
- },
- {
-  "provider": "FBMDS",
-  "fail_rate": 1.0,
-  "checked": 62
+  "provider": "Powderkeg Studios",
+  "fail_rate": 0.7,
+  "checked": 10
  }
 ]
