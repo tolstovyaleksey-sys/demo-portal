@@ -15,14 +15,14 @@
   "checked": 272
  },
  {
-  "provider": "Booming Games",
-  "fail_rate": 1.0,
-  "checked": 259
- },
- {
   "provider": "Betsoft",
   "fail_rate": 1.0,
   "checked": 249
+ },
+ {
+  "provider": "Booming Games",
+  "fail_rate": 1.0,
+  "checked": 259
  },
  {
   "provider": "Endorphina",
@@ -30,14 +30,14 @@
   "checked": 243
  },
  {
-  "provider": "PG Soft",
-  "fail_rate": 0.468,
-  "checked": 158
- },
- {
   "provider": "Fazi",
   "fail_rate": 1.0,
   "checked": 121
+ },
+ {
+  "provider": "PG Soft",
+  "fail_rate": 0.437,
+  "checked": 158
  },
  {
   "provider": "FBMDS",
