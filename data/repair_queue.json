@@ -25,6 +25,26 @@
   "checked": 243
  },
  {
+  "provider": "Air Dice",
+  "fail_rate": 0.575,
+  "checked": 113
+ },
+ {
+  "provider": "Clawbuster",
+  "fail_rate": 0.357,
+  "checked": 70
+ },
+ {
+  "provider": "OneTouch",
+  "fail_rate": 0.49,
+  "checked": 98
+ },
+ {
+  "provider": "Dazaro Gaming",
+  "fail_rate": 0.31,
+  "checked": 29
+ },
+ {
   "provider": "Powderkeg Studios",
   "fail_rate": 0.7,
   "checked": 10

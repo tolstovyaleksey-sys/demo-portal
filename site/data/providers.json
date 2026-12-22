@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:28Z",
+ "updated": "2026-12-22T20:04Z",
  "providers": [
   {
    "provider": "KA Gaming",
@@ -15,11 +15,11 @@
    "provider": "Pragmatic Play",
    "games": 1021,
    "links": 719,
-   "frame_ok": 451,
+   "frame_ok": 710,
    "frame_blocked": 0,
    "broken": 9,
-   "checked": 460,
-   "fail_rate": 0.02
+   "checked": 719,
+   "fail_rate": 0.013
   },
   {
    "provider": "Spinomenal",
@@ -495,11 +495,11 @@
    "provider": "Playnetic",
    "games": 193,
    "links": 180,
-   "frame_ok": 0,
+   "frame_ok": 180,
    "frame_blocked": 0,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 180,
+   "fail_rate": 0.0
   },
   {
    "provider": "Ainsworth",
@@ -545,11 +545,11 @@
    "provider": "BF Games",
    "games": 180,
    "links": 21,
-   "frame_ok": 0,
+   "frame_ok": 21,
    "frame_blocked": 0,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 21,
+   "fail_rate": 0.0
   },
   {
    "provider": "PG Soft",
@@ -685,11 +685,11 @@
    "provider": "KingMidas Games",
    "games": 164,
    "links": 100,
-   "frame_ok": 0,
+   "frame_ok": 99,
    "frame_blocked": 0,
-   "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "broken": 1,
+   "checked": 100,
+   "fail_rate": 0.01
   },
   {
    "provider": "Nolimit City",
@@ -865,11 +865,11 @@
    "provider": "Air Dice",
    "games": 130,
    "links": 113,
-   "frame_ok": 0,
+   "frame_ok": 48,
    "frame_blocked": 0,
-   "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "broken": 65,
+   "checked": 113,
+   "fail_rate": 0.575
   },
   {
    "provider": "Belatra",
@@ -1025,11 +1025,11 @@
    "provider": "Clawbuster",
    "games": 112,
    "links": 70,
-   "frame_ok": 0,
+   "frame_ok": 45,
    "frame_blocked": 0,
-   "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "broken": 25,
+   "checked": 70,
+   "fail_rate": 0.357
   },
   {
    "provider": "Zillion Games",
@@ -1065,11 +1065,11 @@
    "provider": "Apollo Games",
    "games": 107,
    "links": 9,
-   "frame_ok": 0,
+   "frame_ok": 9,
    "frame_blocked": 0,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 9,
+   "fail_rate": 0.0
   },
   {
    "provider": "Darwin Gaming",
@@ -1105,11 +1105,11 @@
    "provider": "Funky Games",
    "games": 101,
    "links": 95,
-   "frame_ok": 0,
+   "frame_ok": 95,
    "frame_blocked": 0,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 95,
+   "fail_rate": 0.0
   },
   {
    "provider": "Microgaming",
@@ -1165,11 +1165,11 @@
    "provider": "OneTouch",
    "games": 99,
    "links": 98,
-   "frame_ok": 0,
+   "frame_ok": 50,
    "frame_blocked": 0,
-   "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "broken": 48,
+   "checked": 98,
+   "fail_rate": 0.49
   },
   {
    "provider": "ReelPlay",
@@ -1305,21 +1305,21 @@
    "provider": "ICONIC21",
    "games": 88,
    "links": 52,
-   "frame_ok": 0,
+   "frame_ok": 52,
    "frame_blocked": 0,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 52,
+   "fail_rate": 0.0
   },
   {
    "provider": "RAW iGaming",
    "games": 87,
    "links": 42,
-   "frame_ok": 0,
+   "frame_ok": 27,
    "frame_blocked": 0,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 27,
+   "fail_rate": 0.0
   },
   {
    "provider": "Uppercut Gaming",
@@ -1335,11 +1335,11 @@
    "provider": "Askmeslot",
    "games": 86,
    "links": 31,
-   "frame_ok": 0,
+   "frame_ok": 31,
    "frame_blocked": 0,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 31,
+   "fail_rate": 0.0
   },
   {
    "provider": "Just for the Win",
@@ -1415,11 +1415,11 @@
    "provider": "NetGaming",
    "games": 79,
    "links": 76,
-   "frame_ok": 0,
+   "frame_ok": 76,
    "frame_blocked": 0,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 76,
+   "fail_rate": 0.0
   },
   {
    "provider": "SmartSoft Gaming",
@@ -1475,11 +1475,11 @@
    "provider": "Expanse Studios",
    "games": 77,
    "links": 71,
-   "frame_ok": 0,
+   "frame_ok": 71,
    "frame_blocked": 0,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 71,
+   "fail_rate": 0.0
   },
   {
    "provider": "Gaming1",
@@ -1675,11 +1675,11 @@
    "provider": "Astriona",
    "games": 69,
    "links": 66,
-   "frame_ok": 0,
+   "frame_ok": 64,
    "frame_blocked": 0,
-   "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "broken": 2,
+   "checked": 66,
+   "fail_rate": 0.03
   },
   {
    "provider": "Slotopia",
@@ -1985,11 +1985,11 @@
    "provider": "Formula Spin",
    "games": 51,
    "links": 45,
-   "frame_ok": 0,
+   "frame_ok": 45,
    "frame_blocked": 0,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 45,
+   "fail_rate": 0.0
   },
   {
    "provider": "WMG",
@@ -2315,11 +2315,11 @@
    "provider": "Kendoo",
    "games": 42,
    "links": 36,
-   "frame_ok": 0,
+   "frame_ok": 34,
    "frame_blocked": 0,
-   "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "broken": 2,
+   "checked": 36,
+   "fail_rate": 0.056
   },
   {
    "provider": "Bally Wulff",
@@ -2385,21 +2385,21 @@
    "provider": "DiJoker",
    "games": 40,
    "links": 11,
-   "frame_ok": 0,
+   "frame_ok": 10,
    "frame_blocked": 0,
-   "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "broken": 1,
+   "checked": 11,
+   "fail_rate": 0.091
   },
   {
    "provider": "DreamPlay",
    "games": 40,
    "links": 9,
-   "frame_ok": 0,
+   "frame_ok": 8,
    "frame_blocked": 0,
-   "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "broken": 1,
+   "checked": 9,
+   "fail_rate": 0.111
   },
   {
    "provider": "Infinity Dragon Studios",
@@ -2445,11 +2445,11 @@
    "provider": "Dynabit Gaming",
    "games": 38,
    "links": 37,
-   "frame_ok": 0,
+   "frame_ok": 34,
    "frame_blocked": 0,
-   "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "broken": 3,
+   "checked": 37,
+   "fail_rate": 0.081
   },
   {
    "provider": "Alchemy Gaming",
@@ -2885,11 +2885,11 @@
    "provider": "Dazaro Gaming",
    "games": 29,
    "links": 29,
-   "frame_ok": 0,
+   "frame_ok": 20,
    "frame_blocked": 0,
-   "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "broken": 9,
+   "checked": 29,
+   "fail_rate": 0.31
   },
   {
    "provider": "Toucan Royale",
@@ -3005,11 +3005,11 @@
    "provider": "HeronBYTE",
    "games": 26,
    "links": 25,
-   "frame_ok": 0,
+   "frame_ok": 25,
    "frame_blocked": 0,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 25,
+   "fail_rate": 0.0
   },
   {
    "provider": "Bubi Studios",
@@ -3245,11 +3245,11 @@
    "provider": "Art of Spin",
    "games": 22,
    "links": 21,
-   "frame_ok": 0,
+   "frame_ok": 21,
    "frame_blocked": 0,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 21,
+   "fail_rate": 0.0
   },
   {
    "provider": "AceRun",
@@ -3655,11 +3655,11 @@
    "provider": "Elbet",
    "games": 17,
    "links": 9,
-   "frame_ok": 0,
+   "frame_ok": 9,
    "frame_blocked": 0,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 9,
+   "fail_rate": 0.0
   },
   {
    "provider": "Blue Tower Games",
@@ -3895,11 +3895,11 @@
    "provider": "Heaven of 7",
    "games": 15,
    "links": 10,
-   "frame_ok": 0,
+   "frame_ok": 10,
    "frame_blocked": 0,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 10,
+   "fail_rate": 0.0
   },
   {
    "provider": "BePlay",
