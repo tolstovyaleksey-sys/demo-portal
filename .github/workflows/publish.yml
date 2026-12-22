@@ -1,0 +1,16 @@
+# Puts the site online about a minute after a push. The long link check runs in daily.yml.
+name: publish
+on:
+  push: {branches: [main], paths: ["data/**", "site/**", "scripts/**", ".github/workflows/publish.yml"]}
+  workflow_dispatch:
+permissions: {contents: read, pages: write, id-token: write}
+concurrency: {group: publish, cancel-in-progress: true}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/merge.py
+      - uses: actions/upload-pages-artifact@v3
+        with: {path: site}
+      - uses: actions/deploy-pages@v4

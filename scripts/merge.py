@@ -4,8 +4,10 @@ Outputs (all under site/data/, served as the public API):
   games.json      one record per game, with a stable id
   providers.json  per-provider counts and health
   games.csv       the same catalog as CSV
+  lobby.json, g/, sl/   small files for the portal and embeds, see lobby.py
 """
 import csv, glob, hashlib, json, os, re, datetime
+import lobby
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = os.path.join(ROOT, "data", "raw")
@@ -75,6 +77,7 @@ def main():
         w.writeheader()
         w.writerows(games)
     print(f"{len(games)} games, {len(provs)} providers")
+    lobby.build(ROOT, games)
 
 
 if __name__ == "__main__":

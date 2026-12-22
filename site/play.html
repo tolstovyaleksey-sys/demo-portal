@@ -1,33 +1,37 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
 <title>Demo</title>
 <style>
-html,body{margin:0;height:100%;background:#111;color:#ddd;font:14px system-ui,sans-serif}
+html,body{margin:0;height:100%;background:#0d2136;color:#dfe9f2;font:16px/1.5 system-ui,sans-serif}
 iframe{border:0;width:100%;height:100%;display:block}
-.msg{display:flex;align-items:center;justify-content:center;height:100%;padding:16px;text-align:center}
+.msg{display:flex;align-items:center;justify-content:center;height:100%;padding:16px;box-sizing:border-box;text-align:center}
 </style>
 </head>
 <body>
-<div class="msg" id="msg">Loading...</div>
+<div class="msg" id="msg" role="status">Cargando…</div>
 <script>
-// Launch wrapper: clients embed /play.html?g=<id>. The real provider URL is resolved
-// here from the catalog, so a fixed template reaches every client site at once.
+// Launch wrapper for client sites: play.html?g=<game id> or play.html?sl=<Slots Launch id>.
+// The provider URL is resolved here, so a repaired link reaches every site at once.
+// If a game cannot open, the parent page gets {type:'demo-unavailable'} and may show something else.
 (async () => {
-  const msg = document.getElementById('msg');
-  const id = new URLSearchParams(location.search).get('g');
+  const msg = document.getElementById('msg'), q = new URLSearchParams(location.search);
+  const stop = text => { msg.textContent = text; parent !== window && parent.postMessage({ type: 'demo-unavailable', g: q.get('g'), sl: q.get('sl') }, '*'); };
+  const load = async path => { const r = await fetch('data/' + path); if (r.status === 404) return {}; if (!r.ok) throw r.status; return r.json(); };
   try {
-    const { games } = await (await fetch('data/games.json')).json();
-    const g = games.find(x => x.id === id);
-    if (!g || !/^https:\/\//.test(g.demo_url)) { msg.textContent = 'Demo is not available for this game.'; return; }
-    if (g.iframe_check === 'blocked' || g.iframe_check === 'broken') { msg.textContent = 'This demo is temporarily unavailable.'; return; }
-    document.title = g.game_name + ' demo';
+    let id = q.get('g') || ''; const sl = q.get('sl') || '';
+    if (!id && /^\d{1,9}$/.test(sl)) id = (await load('sl/' + sl.slice(-2).padStart(2, '0') + '.json'))[sl] || '';
+    const g = /^[0-9a-f]{10}$/.test(id) ? (await load('g/' + id.slice(0, 2) + '.json'))[id] : null;
+    if (!g || !/^https:\/\//.test(g[2])) return stop('Esta demo no está disponible.');
+    if (g[3] > 1) return stop('Esta demo no está disponible por ahora.');
+    document.title = g[0] + ' – demo';
     const f = document.createElement('iframe');
-    f.src = g.demo_url; f.allow = 'fullscreen; autoplay'; f.allowFullscreen = true; f.referrerPolicy = 'origin';
+    f.src = g[2]; f.title = g[0]; f.allow = 'fullscreen; autoplay'; f.allowFullscreen = true; f.referrerPolicy = 'origin';
     msg.replaceWith(f);
-  } catch { msg.textContent = 'Could not load the catalog. Reload the page.'; }
+  } catch { stop('No se pudo cargar la demo. Recarga la página.'); }
 })();
 </script>
 </body>

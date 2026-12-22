@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>База демо-ссылок слотов</title>
+<meta name="claude:search" content="Рабочая база демо-ссылок на слоты по провайдерам. Игры разбиты на блоки: открываются в нашем фрейме, ссылка есть но фрейм не проверен, без демо. Есть поиск, фильтр по провайдеру, список провайдеров со статусом и выгрузка в CSV. Каталог демо-игр, demo links database, slot demo catalog.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@600&display=swap" rel="stylesheet">
+<style>
+/* Layout: summary strip on top, then three stacked status blocks of one dense table each, provider register at the end */
+:root{
+  --bg:#f3f5f6; --surface:#ffffff; --ink:#14232b; --muted:#5b6b73; --line:#d5dcdf;
+  --accent:#14232b; --accent-ink:#ffffff;
+  --ok:#14232b; --ok-bg:transparent; --wait:#5b6b73; --wait-bg:transparent; --off:#5b6b73; --off-bg:transparent;
+  --display:"IBM Plex Sans Condensed","IBM Plex Sans",system-ui,sans-serif;
+  --body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0f181c; --surface:#17232a; --ink:#e4ecef; --muted:#93a4ac; --line:#2a3a42;
+    --accent:#e4ecef; --accent-ink:#0f181c;
+    --ok:#e4ecef; --ok-bg:transparent; --wait:#93a4ac; --wait-bg:transparent; --off:#93a4ac; --off-bg:transparent;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0f181c; --surface:#17232a; --ink:#e4ecef; --muted:#93a4ac; --line:#2a3a42;
+  --accent:#e4ecef; --accent-ink:#0f181c;
+    --ok:#e4ecef; --ok-bg:transparent; --wait:#93a4ac; --wait-bg:transparent; --off:#93a4ac; --off-bg:transparent;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:400 15px/1.45 var(--body)}
+.wrap{max-width:1180px;margin:0 auto;padding:24px 16px 56px;display:flex;flex-direction:column;gap:20px}
+h1{font:600 28px/1.15 var(--display);margin:0;text-wrap:balance}
+h2{font:600 19px/1.2 var(--display);margin:0;text-wrap:balance}
+.sub{color:var(--muted);margin:6px 0 0;max-width:65ch}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:12px 14px}
+.tile b{display:block;font:600 26px/1.1 var(--display);font-variant-numeric:tabular-nums}
+.tile span{color:var(--muted);font-size:13px}
+
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.bar input,.bar select{font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:8px 10px;min-width:0}
+.bar input{flex:1 1 220px}
+button{font:500 14px var(--body);border-radius:6px;padding:8px 14px;cursor:pointer;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink)}
+button.ghost{background:transparent;color:var(--accent)}
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.msg{color:var(--muted);font-size:13px;min-height:1.2em}
+section{background:var(--surface);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.head{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:baseline;padding:14px 16px;border-bottom:1px solid var(--line)}
+.head p{margin:0;color:var(--muted);font-size:13px;flex:1 1 320px}
+.count{font:600 19px var(--display);font-variant-numeric:tabular-nums;color:var(--muted)}
+
+.scroll{overflow-x:auto;max-height:520px;overflow-y:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:7px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{position:sticky;top:0;background:var(--surface);font-weight:600;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;white-space:nowrap}
+td.code,td.url{font-family:var(--mono);font-size:13px}
+td.url a{color:var(--accent);word-break:break-all}
+td.num{text-align:right;font-variant-numeric:tabular-nums}
+.pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:1px 9px;font-size:12px;font-weight:500;white-space:nowrap}
+.pill.ok{background:var(--ok-bg);color:var(--ok);border-color:var(--ok)} .pill.wait{background:var(--wait-bg);color:var(--wait)} .pill.off{background:var(--off-bg);color:var(--off)}
+.empty{padding:18px 16px;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>База демо-ссылок слотов</h1>
+    <p class="sub">Игры разложены по тому, что с ними можно сделать на нашем сайте. База пополняется по провайдерам; дата последней проверки стоит у каждой строки.</p>
+  </header>
+
+  <div class="tiles" id="tiles"></div>
+
+  <div class="bar">
+    <input id="q" type="search" placeholder="Поиск по названию или коду игры" aria-label="Поиск по названию или коду игры">
+    <select id="prov" aria-label="Провайдер"><option value="">Все провайдеры</option></select>
+    <a id="dl" href="data/games.csv" download>Скачать CSV</a>
+    <button id="cp" class="ghost">Скопировать CSV</button>
+  </div>
+  <div class="msg" id="msg" role="status"></div>
+
+  <section class="stripe-ok" id="s-frame">
+    <div class="head"><h2>Открываются в нашем фрейме</h2><span class="count" data-count></span>
+      <p>Ссылка проверена внутри окна на нашем домене и игра загрузилась. Только эти игры можно ставить на сайт вместо Slots Launch.</p></div>
+    <div class="scroll" data-body></div>
+  </section>
+
+  <section class="stripe-wait" id="s-link">
+    <div class="head"><h2>Ссылка есть, фрейм не проверен</h2><span class="count" data-count></span>
+      <p>Демо-ссылка собрана по шаблону провайдера. Отметка "открывается" значит, что ссылка открыта напрямую, не во фрейме.</p></div>
+    <div class="scroll" data-body></div>
+  </section>
+
+  <section class="stripe-off" id="s-none">
+    <div class="head"><h2>Без демо</h2><span class="count" data-count></span>
+      <p>Демо нет, игра еще не вышла или она доступна только через Slots Launch (нужна подписанная ссылка).</p></div>
+    <div class="scroll" data-body></div>
+  </section>
+
+  <section class="stripe-off" id="s-prov">
+    <div class="head"><h2>Провайдеры</h2><span class="count" id="provCount"></span>
+      <p>Число игр и ссылок по каждому провайдеру, сколько из них проверено во фрейме.</p></div>
+    <div class="scroll" id="provBody"></div>
+  </section>
+</div>
+
+<script>
+const $=id=>document.getElementById(id);
+function parseCSV(t){const rows=[];let row=[],cur='',q=false;for(let i=0;i<t.length;i++){const c=t[i];if(q){if(c==='"'){if(t[i+1]==='"'){cur+='"';i++}else q=false}else cur+=c}else if(c==='"')q=true;else if(c===','){row.push(cur);cur=''}else if(c==='\n'){row.push(cur);rows.push(row);row=[];cur=''}else if(c!=='\r')cur+=c}
+  if(cur!==''||row.length){row.push(cur);rows.push(row)}
+  const h=rows.shift();return rows.filter(r=>r.length>1).map(r=>Object.fromEntries(h.map((k,i)=>[k,r[i]??''])))}
+function toCSV(list,cols){const e=v=>/[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v;return [cols.join(',')].concat(list.map(r=>cols.map(c=>e(r[c]||'')).join(','))).join('\n')+'\n'}
+function el(tag,cls,text){const n=document.createElement(tag);if(cls)n.className=cls;if(text!=null)n.textContent=text;return n}
+const COLS=['provider','game_name','game_type','provider_game_code','demo_url','link_status','direct_check','iframe_check','checked_at'];
+const PAGE=200; // rows added per click, the catalog is too long to draw at once
+let DATA=[],PROV=[];
+const group=r=>r.iframe_check==='ok'?'frame':(r.demo_url?'link':'none');
+const noteOf=r=>{
+  if(r.iframe_check==='ok')return['ok','открывается во фрейме'];
+  if(r.iframe_check==='blocked')return['off','фрейм запрещен'];
+  if(r.link_status==='no_demo')return['off','демо нет'];
+  if(r.link_status==='not_released')return['off','еще не вышла'];
+  if(r.link_status==='needs_license')return['off','только через Slots Launch'];
+  if(r.direct_check==='opens')return['ok','открывается напрямую'];
+  return['wait','не проверена'];
+};
+function filtered(){const q=$('q').value.trim().toLowerCase(),p=$('prov').value;
+  return DATA.filter(r=>(!p||r.provider===p)&&(!q||r.game_name.toLowerCase().includes(q)||r.provider_game_code.toLowerCase().includes(q)))}
+function table(list,withUrl){
+  if(!list.length)return el('div','empty','Пока пусто.');
+  const t=el('table'),tr=el('tr');
+  ['Провайдер','Игра','Код игры'].concat(withUrl?['Демо-ссылка']:[]).concat(['Статус','Проверено']).forEach(h=>tr.append(el('th',null,h)));
+  const th=el('thead');th.append(tr);t.append(th);const b=el('tbody');
+  const add=()=>{for(const r of list.slice(b.rows.length,b.rows.length+PAGE)){const row=el('tr');
+    row.append(el('td',null,r.provider),el('td',null,r.game_name),el('td','code',r.provider_game_code));
+    if(withUrl){const td=el('td','url');if(/^https:\/\//.test(r.demo_url)){const a=el('a',null,r.demo_url);a.href=r.demo_url;a.rel='noopener';td.append(a)}row.append(td)}
+    const [k,txt]=noteOf(r);const s=el('td');s.append(el('span','pill '+k,txt));row.append(s,el('td',null,r.checked_at||''));b.append(row)}};
+  add();t.append(b);if(list.length<=PAGE)return t;
+  const w=el('div'),more=el('button','ghost');w.append(t,more);
+  const label=()=>{const left=list.length-b.rows.length;more.hidden=left<=0;more.textContent='Показать еще (осталось '+left.toLocaleString('ru-RU')+')'};
+  more.addEventListener('click',()=>{add();label()});label();return w}
+function fill(id,list,withUrl){const s=$(id);s.querySelector('[data-count]').textContent=list.length.toLocaleString('ru-RU');
+  const body=s.querySelector('[data-body]');body.replaceChildren(table(list,withUrl))}
+function render(){const f=filtered();
+  fill('s-frame',f.filter(r=>group(r)==='frame'),true);
+  fill('s-link',f.filter(r=>group(r)==='link'),true);
+  fill('s-none',f.filter(r=>group(r)==='none'),false)}
+function tiles(){const c=g=>DATA.filter(r=>group(r)===g).length;
+  const provs=new Set(DATA.map(r=>r.provider)).size;
+  const items=[['',DATA.length,'игр в базе'],['',provs+' из '+PROV.length,'провайдеров разобрано'],['ok',c('frame'),'открываются во фрейме'],['wait',c('link'),'ссылка есть, фрейм не проверен'],['off',c('none'),'без демо']];
+  $('tiles').replaceChildren(...items.map(([k,n,l])=>{const d=el('div','tile '+k);d.append(el('b',null,typeof n==='number'?n.toLocaleString('ru-RU'):n),el('span',null,l));return d}))}
+function provTable(){$('provCount').textContent=PROV.length;
+  const t=el('table'),tr=el('tr');['#','Провайдер','Игр','Демо-ссылки'].forEach(h=>tr.append(el('th',null,h)));
+  const th=el('thead');th.append(tr);t.append(th);const b=el('tbody');
+  PROV.forEach((p,i)=>{const row=el('tr');const s=p.demo_status;const k=/во фрейме/.test(s)&&!/ 0 во/.test(s)?'ok':(s==='не начато'?'off':'wait');
+    const td=el('td');td.append(el('span','pill '+k,s));
+    row.append(el('td','num',String(i+1)),el('td',null,p.provider),el('td','num',p.games),td);b.append(row)});
+  t.append(b);$('provBody').replaceChildren(t)}
+function say(t){$('msg').textContent=t}
+async function boot(){
+  try{const [a,b]=await Promise.all([fetch('data/games.csv').then(r=>r.text()),fetch('data/providers.json').then(r=>r.json())]);
+    DATA=parseCSV(a);PROV=b.providers.map(p=>({provider:p.provider,games:String(p.games),demo_status:p.links?(p.links+' ссылок, '+p.frame_ok+' во фрейме'):'не начато'}))}catch(e){say('Не удалось загрузить данные. Обновите страницу.');return}
+  const sel=$('prov');[...new Set(DATA.map(r=>r.provider))].sort().forEach(p=>{const o=el('option',null,p);o.value=p;sel.append(o)});
+  tiles();render();provTable();
+  $('q').addEventListener('input',render);sel.addEventListener('change',render);
+  $('cp').addEventListener('click',async()=>{const f=filtered();try{await navigator.clipboard.writeText(toCSV(f,COLS));say('Скопировано строк: '+f.length)}catch(e){say('Браузер не дал скопировать. Попробуйте еще раз.')}});
+  const dl=null;
+  if(dl){$('dl').hidden=false;$('dl').addEventListener('click',async()=>{const f=filtered();
+    try{await dl.save({filename:'demo_links.csv',data:toCSV(f,COLS)});say('Файл сохранен, строк: '+f.length)}catch(e){say('Файл не сохранен. Можно скопировать CSV соседней кнопкой.')}})}
+}
+boot();
+</script>
+</body>
+</html>
