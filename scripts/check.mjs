@@ -11,7 +11,8 @@ const LIMIT = Number(process.argv[process.argv.indexOf('--limit') + 1]) || 300;
 const CONC = 6, TIMEOUT = 25000;
 const today = new Date().toISOString().slice(0, 10);
 
-const games = JSON.parse(fs.readFileSync(ROOT + 'site/data/games.json')).games.filter(g => g.demo_url);
+const games = JSON.parse(fs.readFileSync(ROOT + 'site/data/games.json')).games
+  .filter(g => g.demo_url && g.link_status !== 'needs_license'); // Slots Launch opens spend the paid monthly quota
 const checksPath = ROOT + 'data/checks.csv';
 const checks = new Map();
 if (fs.existsSync(checksPath)) {
@@ -41,6 +42,9 @@ function framePolicy(headers) {
   return 'ok';
 }
 
+// a frozen game page can hang evaluate() or close() forever, so cap each game
+const capped = p => Promise.race([p, new Promise(res => setTimeout(res, 60000, { direct_check: 'broken', iframe_check: 'broken' }).unref())]);
+
 async function checkOne(browser, g) {
   const page = await browser.newPage();
   let policy = 'ok', status = 0;
@@ -51,18 +55,28 @@ async function checkOne(browser, g) {
   });
   try {
     await page.goto(`http://localhost:${port}/?u=${encodeURIComponent(g.demo_url)}`, { timeout: TIMEOUT });
-    await page.waitForTimeout(6000);
-    const child = page.frames().find(f => f !== page.mainFrame());
-    const text = child ? (await child.evaluate(() => document.body?.innerText || '').catch(() => '')).slice(0, 2000).toLowerCase() : '';
-    const hasCanvas = child ? await child.evaluate(() => !!document.querySelector('canvas,iframe')).catch(() => false) : false;
+    // heavy games need up to 20 s; stop as soon as something is on screen
+    let text = '', hasCanvas = false;
+    for (const end = Date.now() + 20000; Date.now() < end;) {
+      await page.waitForTimeout(2000);
+      const child = page.frames().find(f => f !== page.mainFrame());
+      if (child) {
+        text = (await child.evaluate(() => document.body?.innerText || '').catch(() => '')).slice(0, 2000).trim().toLowerCase();
+        hasCanvas = await child.evaluate(() => !!document.querySelector('canvas,iframe')).catch(() => false);
+      }
+      if (policy === 'blocked' || status >= 400 || hasCanvas || text.length > 0) break;
+    }
+    if (hasCanvas || text) await page.waitForTimeout(3000); // let a late error message show up
+    const last = page.frames().find(f => f !== page.mainFrame());
+    if (last) text = (await last.evaluate(() => document.body?.innerText || '').catch(() => text)).slice(0, 2000).toLowerCase();
     let iframe;
     if (policy === 'blocked') iframe = 'blocked';
-    else if (status >= 400 || /game not found|not available|error 404|access denied/.test(text)) iframe = 'broken';
+    else if (status >= 400 || /game not found|not available|error 404|access denied|connection problem|an error has occurred/.test(text)) iframe = 'broken';
     else if (hasCanvas || text.length > 0) iframe = 'ok';
     else iframe = 'broken';
     return { direct_check: iframe === 'broken' ? 'broken' : 'opens', iframe_check: iframe };
   } catch { return { direct_check: 'broken', iframe_check: 'broken' }; }
-  finally { await page.close(); }
+  finally { page.close().catch(() => {}); }
 }
 
 const browser = await chromium.launch();
@@ -70,12 +84,13 @@ let i = 0;
 await Promise.all(Array.from({ length: CONC }, async () => {
   while (i < queue.length) {
     const g = queue[i++];
-    const r = await checkOne(browser, g);
+    const r = await capped(checkOne(browser, g));
     checks.set(g.id, { id: g.id, provider: g.provider.replace(/,/g, ' '), ...r, checked_at: today });
   }
 }));
-await browser.close(); server.close();
+await Promise.race([browser.close(), new Promise(r => setTimeout(r, 10000))]); server.close();
 
 const cols = ['id', 'provider', 'direct_check', 'iframe_check', 'checked_at'];
 fs.writeFileSync(checksPath, [cols.join(','), ...[...checks.values()].map(c => cols.map(k => c[k] || '').join(','))].join('\n') + '\n');
 console.log(`checked ${queue.length}`);
+process.exit(0);
