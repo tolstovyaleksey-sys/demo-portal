@@ -1,6 +1,6 @@
-# Report 2026-12-23
+# Report 2026-12-24
 
-Games: 40660 | links: 11239 | checked in frame: 11083 | open in frame: 7903 | blocked: 2360 | broken: 820
+Games: 40660 | links: 11239 | checked in frame: 11239 | open in frame: 7978 | blocked: 2454 | broken: 807
 
 ## Needs repair
 
@@ -11,7 +11,7 @@ Games: 40660 | links: 11239 | checked in frame: 11083 | open in frame: 7903 | bl
 - Betsoft: 100% of 249 failed
 - Booming Games: 100% of 259 failed
 - Endorphina: 100% of 243 failed
-- Fazi: 100% of 27 failed
+- Fazi: 100% of 121 failed
 - Air Dice: 57% of 113 failed
 - Tom Horn Gaming: 31% of 121 failed
 - YOriginal: 42% of 78 failed
@@ -36,7 +36,7 @@ Games: 40660 | links: 11239 | checked in frame: 11083 | open in frame: 7903 | bl
 | Greentube | 382 | 0 | 0 | 0 | 0 | 0 |
 | Red Tiger | 374 | 357 | 357 | 12 | 0 | 345 |
 | High 5 Games | 352 | 0 | 0 | 0 | 0 | 0 |
-| CT Interactive | 346 | 339 | 339 | 338 | 0 | 1 |
+| CT Interactive | 346 | 339 | 339 | 339 | 0 | 0 |
 | IGT | 334 | 0 | 0 | 0 | 0 | 0 |
 | Evoplay | 320 | 272 | 272 | 47 | 158 | 67 |
 | Betsoft | 312 | 249 | 249 | 0 | 249 | 0 |
@@ -49,7 +49,7 @@ Games: 40660 | links: 11239 | checked in frame: 11083 | open in frame: 7903 | bl
 | Booming Games | 295 | 259 | 259 | 0 | 259 | 0 |
 | Habanero | 292 | 229 | 229 | 229 | 0 | 0 |
 | MGA | 288 | 0 | 0 | 0 | 0 | 0 |
-| Kalamba Games | 271 | 187 | 187 | 175 | 0 | 12 |
+| Kalamba Games | 271 | 187 | 187 | 187 | 0 | 0 |
 | Hölle Games | 270 | 235 | 235 | 219 | 0 | 16 |
 | RubyPlay | 261 | 220 | 220 | 220 | 0 | 0 |
 | Genii | 257 | 0 | 0 | 0 | 0 | 0 |
@@ -65,7 +65,7 @@ Games: 40660 | links: 11239 | checked in frame: 11083 | open in frame: 7903 | bl
 | SpinOro | 230 | 0 | 0 | 0 | 0 | 0 |
 | Merkur | 228 | 0 | 0 | 0 | 0 | 0 |
 | 7777 gaming | 218 | 0 | 0 | 0 | 0 | 0 |
-| Fazi | 213 | 121 | 27 | 0 | 27 | 0 |
+| Fazi | 213 | 121 | 121 | 0 | 121 | 0 |
 | Platipus | 211 | 177 | 177 | 177 | 0 | 0 |
 | GameArt | 211 | 193 | 193 | 193 | 0 | 0 |
 | WorldMatch | 210 | 0 | 0 | 0 | 0 | 0 |
@@ -145,7 +145,7 @@ Games: 40660 | links: 11239 | checked in frame: 11083 | open in frame: 7903 | bl
 | Zeusplay | 98 | 0 | 0 | 0 | 0 | 0 |
 | Lightning Box Games | 97 | 0 | 0 | 0 | 0 | 0 |
 | Adell | 95 | 0 | 0 | 0 | 0 | 0 |
-| FBMDS | 92 | 62 | 0 | 0 | 0 | 0 |
+| FBMDS | 92 | 62 | 62 | 62 | 0 | 0 |
 | Bigpot Gaming | 92 | 0 | 0 | 0 | 0 | 0 |
 | BT Gaming | 91 | 0 | 0 | 0 | 0 | 0 |
 | InOut | 91 | 0 | 0 | 0 | 0 | 0 |

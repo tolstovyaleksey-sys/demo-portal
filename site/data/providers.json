@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:49Z",
+ "updated": "2026-12-24T11:02Z",
  "providers": [
   {
    "provider": "KA Gaming",
@@ -135,11 +135,11 @@
    "provider": "CT Interactive",
    "games": 346,
    "links": 339,
-   "frame_ok": 338,
+   "frame_ok": 339,
    "frame_blocked": 0,
-   "broken": 1,
+   "broken": 0,
    "checked": 339,
-   "fail_rate": 0.003
+   "fail_rate": 0.0
   },
   {
    "provider": "IGT",
@@ -265,11 +265,11 @@
    "provider": "Kalamba Games",
    "games": 271,
    "links": 187,
-   "frame_ok": 175,
+   "frame_ok": 187,
    "frame_blocked": 0,
-   "broken": 12,
+   "broken": 0,
    "checked": 187,
-   "fail_rate": 0.064
+   "fail_rate": 0.0
   },
   {
    "provider": "Hölle Games",
@@ -426,9 +426,9 @@
    "games": 213,
    "links": 121,
    "frame_ok": 0,
-   "frame_blocked": 27,
+   "frame_blocked": 121,
    "broken": 0,
-   "checked": 27,
+   "checked": 121,
    "fail_rate": 1.0
   },
   {
@@ -1225,11 +1225,11 @@
    "provider": "FBMDS",
    "games": 92,
    "links": 62,
-   "frame_ok": 0,
+   "frame_ok": 62,
    "frame_blocked": 0,
    "broken": 0,
-   "checked": 0,
-   "fail_rate": null
+   "checked": 62,
+   "fail_rate": 0.0
   },
   {
    "provider": "Bigpot Gaming",
