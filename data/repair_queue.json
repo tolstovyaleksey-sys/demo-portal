@@ -56,7 +56,7 @@
  },
  {
   "provider": "Clawbuster",
-  "fail_rate": 0.357,
+  "fail_rate": 0.714,
   "checked": 70
  },
  {
@@ -71,7 +71,7 @@
  },
  {
   "provider": "Dazaro Gaming",
-  "fail_rate": 0.31,
+  "fail_rate": 0.345,
   "checked": 29
  },
  {

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:02Z",
+ "updated": "2026-12-25T11:16Z",
  "providers": [
   {
    "provider": "KA Gaming",
@@ -705,11 +705,11 @@
    "provider": "Dragon Gaming",
    "games": 156,
    "links": 125,
-   "frame_ok": 124,
+   "frame_ok": 125,
    "frame_blocked": 0,
-   "broken": 1,
+   "broken": 0,
    "checked": 125,
-   "fail_rate": 0.008
+   "fail_rate": 0.0
   },
   {
    "provider": "REDSTONE",
@@ -1025,11 +1025,11 @@
    "provider": "Clawbuster",
    "games": 112,
    "links": 70,
-   "frame_ok": 45,
-   "frame_blocked": 0,
-   "broken": 25,
+   "frame_ok": 20,
+   "frame_blocked": 47,
+   "broken": 3,
    "checked": 70,
-   "fail_rate": 0.357
+   "fail_rate": 0.714
   },
   {
    "provider": "Zillion Games",
@@ -1675,11 +1675,11 @@
    "provider": "Astriona",
    "games": 69,
    "links": 66,
-   "frame_ok": 64,
+   "frame_ok": 66,
    "frame_blocked": 0,
-   "broken": 2,
+   "broken": 0,
    "checked": 66,
-   "fail_rate": 0.03
+   "fail_rate": 0.0
   },
   {
    "provider": "Slotopia",
@@ -2885,11 +2885,11 @@
    "provider": "Dazaro Gaming",
    "games": 29,
    "links": 29,
-   "frame_ok": 20,
+   "frame_ok": 19,
    "frame_blocked": 0,
-   "broken": 9,
+   "broken": 10,
    "checked": 29,
-   "fail_rate": 0.31
+   "fail_rate": 0.345
   },
   {
    "provider": "Toucan Royale",

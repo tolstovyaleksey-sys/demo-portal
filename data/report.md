@@ -1,6 +1,6 @@
-# Report 2026-12-24
+# Report 2026-12-25
 
-Games: 40660 | links: 11239 | checked in frame: 11239 | open in frame: 7978 | blocked: 2454 | broken: 807
+Games: 40660 | links: 11239 | checked in frame: 11239 | open in frame: 7955 | blocked: 2501 | broken: 783
 
 ## Needs repair
 
@@ -15,10 +15,10 @@ Games: 40660 | links: 11239 | checked in frame: 11239 | open in frame: 7978 | bl
 - Air Dice: 57% of 113 failed
 - Tom Horn Gaming: 31% of 121 failed
 - YOriginal: 42% of 78 failed
-- Clawbuster: 36% of 70 failed
+- Clawbuster: 71% of 70 failed
 - OneTouch: 49% of 98 failed
 - Slotopia: 100% of 63 failed
-- Dazaro Gaming: 31% of 29 failed
+- Dazaro Gaming: 34% of 29 failed
 - Powderkeg Studios: 70% of 10 failed
 
 | Provider | Games | Links | Checked | Open | Blocked | Broken |
@@ -93,7 +93,7 @@ Games: 40660 | links: 11239 | checked in frame: 11239 | open in frame: 7978 | bl
 | PopOK Gaming | 167 | 144 | 144 | 144 | 0 | 0 |
 | KingMidas Games | 164 | 100 | 100 | 99 | 0 | 1 |
 | Nolimit City | 164 | 144 | 144 | 144 | 0 | 0 |
-| Dragon Gaming | 156 | 125 | 125 | 124 | 0 | 1 |
+| Dragon Gaming | 156 | 125 | 125 | 125 | 0 | 0 |
 | REDSTONE | 156 | 0 | 0 | 0 | 0 | 0 |
 | AGT Software | 154 | 0 | 0 | 0 | 0 | 0 |
 | Iron Dog Studio | 152 | 0 | 0 | 0 | 0 | 0 |
@@ -125,7 +125,7 @@ Games: 40660 | links: 11239 | checked in frame: 11239 | open in frame: 7978 | bl
 | Thunderkick | 116 | 0 | 0 | 0 | 0 | 0 |
 | Mancala Gaming | 114 | 0 | 0 | 0 | 0 | 0 |
 | YOriginal | 113 | 78 | 78 | 45 | 0 | 33 |
-| Clawbuster | 112 | 70 | 70 | 45 | 0 | 25 |
+| Clawbuster | 112 | 70 | 70 | 20 | 47 | 3 |
 | Zillion Games | 110 | 70 | 70 | 70 | 0 | 0 |
 | Fugaso | 109 | 18 | 18 | 18 | 0 | 0 |
 | Popiplay | 109 | 95 | 95 | 95 | 0 | 0 |
@@ -190,7 +190,7 @@ Games: 40660 | links: 11239 | checked in frame: 11239 | open in frame: 7978 | bl
 | Paperclip Gaming | 73 | 0 | 0 | 0 | 0 | 0 |
 | Yellow Bat | 72 | 0 | 0 | 0 | 0 | 0 |
 | Pixmove Games | 70 | 0 | 0 | 0 | 0 | 0 |
-| Astriona | 69 | 66 | 66 | 64 | 0 | 2 |
+| Astriona | 69 | 66 | 66 | 66 | 0 | 0 |
 | Slotopia | 67 | 63 | 63 | 0 | 63 | 0 |
 | Advantplay | 67 | 0 | 0 | 0 | 0 | 0 |
 | Playzia | 67 | 0 | 0 | 0 | 0 | 0 |
@@ -311,7 +311,7 @@ Games: 40660 | links: 11239 | checked in frame: 11239 | open in frame: 7978 | bl
 | Storm Gaming | 30 | 0 | 0 | 0 | 0 | 0 |
 | Tornado Games | 30 | 0 | 0 | 0 | 0 | 0 |
 | Witch | 30 | 0 | 0 | 0 | 0 | 0 |
-| Dazaro Gaming | 29 | 29 | 29 | 20 | 0 | 9 |
+| Dazaro Gaming | 29 | 29 | 29 | 19 | 0 | 10 |
 | Toucan Royale | 29 | 0 | 0 | 0 | 0 | 0 |
 | Bulletproof Games | 28 | 0 | 0 | 0 | 0 | 0 |
 | Million Games | 28 | 0 | 0 | 0 | 0 | 0 |
