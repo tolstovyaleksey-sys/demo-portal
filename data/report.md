@@ -1,6 +1,6 @@
-# Report 2026-12-25
+# Report 2026-12-26
 
-Games: 40660 | links: 11239 | checked in frame: 11239 | open in frame: 7955 | blocked: 2501 | broken: 783
+Games: 40660 | links: 11239 | checked in frame: 11239 | open in frame: 7970 | blocked: 2501 | broken: 768
 
 ## Needs repair
 
@@ -19,7 +19,6 @@ Games: 40660 | links: 11239 | checked in frame: 11239 | open in frame: 7955 | bl
 - OneTouch: 49% of 98 failed
 - Slotopia: 100% of 63 failed
 - Dazaro Gaming: 34% of 29 failed
-- Powderkeg Studios: 70% of 10 failed
 
 | Provider | Games | Links | Checked | Open | Blocked | Broken |
 |---|---|---|---|---|---|---|
@@ -50,7 +49,7 @@ Games: 40660 | links: 11239 | checked in frame: 11239 | open in frame: 7955 | bl
 | Habanero | 292 | 229 | 229 | 229 | 0 | 0 |
 | MGA | 288 | 0 | 0 | 0 | 0 | 0 |
 | Kalamba Games | 271 | 187 | 187 | 187 | 0 | 0 |
-| Hölle Games | 270 | 235 | 235 | 219 | 0 | 16 |
+| Hölle Games | 270 | 235 | 235 | 227 | 0 | 8 |
 | RubyPlay | 261 | 220 | 220 | 220 | 0 | 0 |
 | Genii | 257 | 0 | 0 | 0 | 0 | 0 |
 | RTG Slots | 256 | 0 | 0 | 0 | 0 | 0 |
@@ -136,7 +135,7 @@ Games: 40660 | links: 11239 | checked in frame: 11239 | open in frame: 7955 | bl
 | Funky Games | 101 | 95 | 95 | 95 | 0 | 0 |
 | Microgaming | 101 | 0 | 0 | 0 | 0 | 0 |
 | UU Slots | 101 | 0 | 0 | 0 | 0 | 0 |
-| Fantasma Games | 100 | 70 | 70 | 69 | 0 | 1 |
+| Fantasma Games | 100 | 70 | 70 | 70 | 0 | 0 |
 | Eyecon | 100 | 0 | 0 | 0 | 0 | 0 |
 | RB7 | 100 | 0 | 0 | 0 | 0 | 0 |
 | OneTouch | 99 | 98 | 98 | 50 | 0 | 48 |
@@ -283,7 +282,7 @@ Games: 40660 | links: 11239 | checked in frame: 11239 | open in frame: 7955 | bl
 | 7Rings Gaming | 35 | 0 | 0 | 0 | 0 | 0 |
 | Ninja Gaming | 35 | 0 | 0 | 0 | 0 | 0 |
 | Boldplay | 34 | 12 | 12 | 12 | 0 | 0 |
-| Armadillo Studios | 34 | 27 | 27 | 26 | 0 | 1 |
+| Armadillo Studios | 34 | 27 | 27 | 25 | 0 | 2 |
 | Revolver Gaming | 34 | 34 | 34 | 34 | 0 | 0 |
 | Crazy Tooth Studio | 34 | 0 | 0 | 0 | 0 | 0 |
 | King Show Games | 34 | 0 | 0 | 0 | 0 | 0 |
@@ -411,7 +410,7 @@ Games: 40660 | links: 11239 | checked in frame: 11239 | open in frame: 7955 | bl
 | Solidicon | 16 | 0 | 0 | 0 | 0 | 0 |
 | Titan Gaming | 16 | 0 | 0 | 0 | 0 | 0 |
 | Waystar | 16 | 0 | 0 | 0 | 0 | 0 |
-| Powderkeg Studios | 15 | 10 | 10 | 3 | 0 | 7 |
+| Powderkeg Studios | 15 | 10 | 10 | 10 | 0 | 0 |
 | Heaven of 7 | 15 | 10 | 10 | 10 | 0 | 0 |
 | BePlay | 15 | 0 | 0 | 0 | 0 | 0 |
 | Big Ducking Wings | 15 | 0 | 0 | 0 | 0 | 0 |

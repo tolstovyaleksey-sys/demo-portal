@@ -73,10 +73,5 @@
   "provider": "Dazaro Gaming",
   "fail_rate": 0.345,
   "checked": 29
- },
- {
-  "provider": "Powderkeg Studios",
-  "fail_rate": 0.7,
-  "checked": 10
  }
 ]

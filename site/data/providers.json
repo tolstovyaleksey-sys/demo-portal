@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T11:16Z",
+ "updated": "2026-12-26T10:46Z",
  "providers": [
   {
    "provider": "KA Gaming",
@@ -275,11 +275,11 @@
    "provider": "Hölle Games",
    "games": 270,
    "links": 235,
-   "frame_ok": 219,
+   "frame_ok": 227,
    "frame_blocked": 0,
-   "broken": 16,
+   "broken": 8,
    "checked": 235,
-   "fail_rate": 0.068
+   "fail_rate": 0.034
   },
   {
    "provider": "RubyPlay",
@@ -1135,11 +1135,11 @@
    "provider": "Fantasma Games",
    "games": 100,
    "links": 70,
-   "frame_ok": 69,
+   "frame_ok": 70,
    "frame_blocked": 0,
-   "broken": 1,
+   "broken": 0,
    "checked": 70,
-   "fail_rate": 0.014
+   "fail_rate": 0.0
   },
   {
    "provider": "Eyecon",
@@ -2605,11 +2605,11 @@
    "provider": "Armadillo Studios",
    "games": 34,
    "links": 27,
-   "frame_ok": 26,
+   "frame_ok": 25,
    "frame_blocked": 0,
-   "broken": 1,
+   "broken": 2,
    "checked": 27,
-   "fail_rate": 0.037
+   "fail_rate": 0.074
   },
   {
    "provider": "Revolver Gaming",
@@ -3885,11 +3885,11 @@
    "provider": "Powderkeg Studios",
    "games": 15,
    "links": 10,
-   "frame_ok": 3,
+   "frame_ok": 10,
    "frame_blocked": 0,
-   "broken": 7,
+   "broken": 0,
    "checked": 10,
-   "fail_rate": 0.7
+   "fail_rate": 0.0
   },
   {
    "provider": "Heaven of 7",
