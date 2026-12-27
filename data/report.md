@@ -1,6 +1,6 @@
-# Report 2026-12-26
+# Report 2026-12-27
 
-Games: 40660 | links: 11239 | checked in frame: 11239 | open in frame: 7970 | blocked: 2501 | broken: 768
+Games: 40660 | links: 11239 | checked in frame: 11239 | open in frame: 7968 | blocked: 2501 | broken: 770
 
 ## Needs repair
 
@@ -60,7 +60,7 @@ Games: 40660 | links: 11239 | checked in frame: 11239 | open in frame: 7970 | bl
 | Inspired Gaming | 245 | 0 | 0 | 0 | 0 | 0 |
 | Amatic | 244 | 0 | 0 | 0 | 0 | 0 |
 | Relax Gaming | 240 | 0 | 0 | 0 | 0 | 0 |
-| OctoPlay | 234 | 173 | 173 | 168 | 0 | 5 |
+| OctoPlay | 234 | 173 | 173 | 166 | 0 | 7 |
 | SpinOro | 230 | 0 | 0 | 0 | 0 | 0 |
 | Merkur | 228 | 0 | 0 | 0 | 0 | 0 |
 | 7777 gaming | 218 | 0 | 0 | 0 | 0 | 0 |

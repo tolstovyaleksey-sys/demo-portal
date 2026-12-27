@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:46Z",
+ "updated": "2026-12-27T10:53Z",
  "providers": [
   {
    "provider": "KA Gaming",
@@ -385,11 +385,11 @@
    "provider": "OctoPlay",
    "games": 234,
    "links": 173,
-   "frame_ok": 168,
+   "frame_ok": 166,
    "frame_blocked": 0,
-   "broken": 5,
+   "broken": 7,
    "checked": 173,
-   "fail_rate": 0.029
+   "fail_rate": 0.04
   },
   {
    "provider": "SpinOro",
