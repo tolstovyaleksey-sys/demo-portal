@@ -1,6 +1,6 @@
-# Report 2026-12-27
+# Report 2026-12-28
 
-Games: 40660 | links: 11239 | checked in frame: 11239 | open in frame: 7968 | blocked: 2501 | broken: 770
+Games: 40660 | links: 11239 | checked in frame: 11239 | open in frame: 7958 | blocked: 2501 | broken: 780
 
 ## Needs repair
 
@@ -71,7 +71,7 @@ Games: 40660 | links: 11239 | checked in frame: 11239 | open in frame: 7968 | bl
 | Rival | 198 | 18 | 18 | 18 | 0 | 0 |
 | Gamomat | 197 | 0 | 0 | 0 | 0 | 0 |
 | Triple Cherry | 195 | 107 | 107 | 107 | 0 | 0 |
-| Playnetic | 193 | 180 | 180 | 180 | 0 | 0 |
+| Playnetic | 193 | 180 | 180 | 174 | 0 | 6 |
 | Ainsworth | 193 | 0 | 0 | 0 | 0 | 0 |
 | Skywind | 188 | 0 | 0 | 0 | 0 | 0 |
 | Gaming Realms | 183 | 156 | 156 | 149 | 0 | 7 |
@@ -89,7 +89,7 @@ Games: 40660 | links: 11239 | checked in frame: 11239 | open in frame: 7968 | bl
 | Amigo Gaming | 168 | 0 | 0 | 0 | 0 | 0 |
 | Elk Studios | 167 | 119 | 119 | 118 | 0 | 1 |
 | Nucleus Gaming | 167 | 151 | 151 | 151 | 0 | 0 |
-| PopOK Gaming | 167 | 144 | 144 | 144 | 0 | 0 |
+| PopOK Gaming | 167 | 144 | 144 | 140 | 0 | 4 |
 | KingMidas Games | 164 | 100 | 100 | 99 | 0 | 1 |
 | Nolimit City | 164 | 144 | 144 | 144 | 0 | 0 |
 | Dragon Gaming | 156 | 125 | 125 | 125 | 0 | 0 |

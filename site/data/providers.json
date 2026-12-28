@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T10:53Z",
+ "updated": "2026-12-28T12:24Z",
  "providers": [
   {
    "provider": "KA Gaming",
@@ -495,11 +495,11 @@
    "provider": "Playnetic",
    "games": 193,
    "links": 180,
-   "frame_ok": 180,
+   "frame_ok": 174,
    "frame_blocked": 0,
-   "broken": 0,
+   "broken": 6,
    "checked": 180,
-   "fail_rate": 0.0
+   "fail_rate": 0.033
   },
   {
    "provider": "Ainsworth",
@@ -675,11 +675,11 @@
    "provider": "PopOK Gaming",
    "games": 167,
    "links": 144,
-   "frame_ok": 144,
+   "frame_ok": 140,
    "frame_blocked": 0,
-   "broken": 0,
+   "broken": 4,
    "checked": 144,
-   "fail_rate": 0.0
+   "fail_rate": 0.028
   },
   {
    "provider": "KingMidas Games",
