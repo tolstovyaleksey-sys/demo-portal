@@ -1,19 +1,18 @@
-# Report 2026-12-29
+# Report 2026-12-30
 
-Games: 40660 | links: 11239 | checked in frame: 11239 | open in frame: 7958 | blocked: 2501 | broken: 780
+Games: 40660 | links: 11239 | checked in frame: 11239 | open in frame: 8307 | blocked: 2506 | broken: 426
 
 ## Needs repair
 
 - KA Gaming: 100% of 1068 failed
 - Wazdan: 100% of 268 failed
-- Red Tiger: 97% of 357 failed
 - Evoplay: 83% of 272 failed
 - Betsoft: 100% of 249 failed
 - Booming Games: 100% of 259 failed
 - Endorphina: 100% of 243 failed
 - Fazi: 100% of 121 failed
 - Air Dice: 57% of 113 failed
-- Tom Horn Gaming: 31% of 121 failed
+- Tom Horn Gaming: 32% of 121 failed
 - YOriginal: 42% of 78 failed
 - Clawbuster: 71% of 70 failed
 - OneTouch: 49% of 98 failed
@@ -23,17 +22,17 @@ Games: 40660 | links: 11239 | checked in frame: 11239 | open in frame: 7958 | bl
 | Provider | Games | Links | Checked | Open | Blocked | Broken |
 |---|---|---|---|---|---|---|
 | KA Gaming | 1109 | 1068 | 1068 | 0 | 1068 | 0 |
-| Pragmatic Play | 1021 | 719 | 719 | 710 | 0 | 9 |
+| Pragmatic Play | 1021 | 719 | 719 | 716 | 0 | 3 |
 | Spinomenal | 851 | 327 | 327 | 327 | 0 | 0 |
 | ABXplay | 709 | 0 | 0 | 0 | 0 | 0 |
 | Playtech | 704 | 0 | 0 | 0 | 0 | 0 |
 | Play'n GO | 549 | 487 | 487 | 395 | 0 | 92 |
 | Light & Wonder | 529 | 0 | 0 | 0 | 0 | 0 |
 | Amusnet | 438 | 0 | 0 | 0 | 0 | 0 |
-| Wazdan | 407 | 268 | 268 | 0 | 263 | 5 |
+| Wazdan | 407 | 268 | 268 | 0 | 268 | 0 |
 | BGaming | 393 | 338 | 338 | 288 | 29 | 21 |
 | Greentube | 382 | 0 | 0 | 0 | 0 | 0 |
-| Red Tiger | 374 | 357 | 357 | 12 | 0 | 345 |
+| Red Tiger | 374 | 357 | 357 | 357 | 0 | 0 |
 | High 5 Games | 352 | 0 | 0 | 0 | 0 | 0 |
 | CT Interactive | 346 | 339 | 339 | 339 | 0 | 0 |
 | IGT | 334 | 0 | 0 | 0 | 0 | 0 |
@@ -110,7 +109,7 @@ Games: 40660 | links: 11239 | checked in frame: 11239 | open in frame: 7958 | bl
 | Capecod Gaming | 131 | 0 | 0 | 0 | 0 | 0 |
 | Air Dice | 130 | 113 | 113 | 48 | 0 | 65 |
 | Belatra | 129 | 0 | 0 | 0 | 0 | 0 |
-| Tom Horn Gaming | 128 | 121 | 121 | 84 | 0 | 37 |
+| Tom Horn Gaming | 128 | 121 | 121 | 82 | 0 | 39 |
 | Spinberry | 128 | 0 | 0 | 0 | 0 | 0 |
 | YGR | 126 | 0 | 0 | 0 | 0 | 0 |
 | Aspect Gaming | 122 | 0 | 0 | 0 | 0 | 0 |

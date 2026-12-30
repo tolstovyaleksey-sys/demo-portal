@@ -10,11 +10,6 @@
   "checked": 268
  },
  {
-  "provider": "Red Tiger",
-  "fail_rate": 0.966,
-  "checked": 357
- },
- {
   "provider": "Evoplay",
   "fail_rate": 0.827,
   "checked": 272
@@ -46,7 +41,7 @@
  },
  {
   "provider": "Tom Horn Gaming",
-  "fail_rate": 0.306,
+  "fail_rate": 0.322,
   "checked": 121
  },
  {

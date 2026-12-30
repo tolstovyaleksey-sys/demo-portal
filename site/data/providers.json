@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T11:43Z",
+ "updated": "2026-12-30T11:25Z",
  "providers": [
   {
    "provider": "KA Gaming",
@@ -15,11 +15,11 @@
    "provider": "Pragmatic Play",
    "games": 1021,
    "links": 719,
-   "frame_ok": 710,
+   "frame_ok": 716,
    "frame_blocked": 0,
-   "broken": 9,
+   "broken": 3,
    "checked": 719,
-   "fail_rate": 0.013
+   "fail_rate": 0.004
   },
   {
    "provider": "Spinomenal",
@@ -86,8 +86,8 @@
    "games": 407,
    "links": 268,
    "frame_ok": 0,
-   "frame_blocked": 263,
-   "broken": 5,
+   "frame_blocked": 268,
+   "broken": 0,
    "checked": 268,
    "fail_rate": 1.0
   },
@@ -115,11 +115,11 @@
    "provider": "Red Tiger",
    "games": 374,
    "links": 357,
-   "frame_ok": 12,
+   "frame_ok": 357,
    "frame_blocked": 0,
-   "broken": 345,
+   "broken": 0,
    "checked": 357,
-   "fail_rate": 0.966
+   "fail_rate": 0.0
   },
   {
    "provider": "High 5 Games",
@@ -885,11 +885,11 @@
    "provider": "Tom Horn Gaming",
    "games": 128,
    "links": 121,
-   "frame_ok": 84,
+   "frame_ok": 82,
    "frame_blocked": 0,
-   "broken": 37,
+   "broken": 39,
    "checked": 121,
-   "fail_rate": 0.306
+   "fail_rate": 0.322
   },
   {
    "provider": "Spinberry",
