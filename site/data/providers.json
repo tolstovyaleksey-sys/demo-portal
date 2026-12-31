@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:25Z",
+ "updated": "2026-12-31T11:42Z",
  "providers": [
   {
    "provider": "KA Gaming",
@@ -1015,11 +1015,11 @@
    "provider": "YOriginal",
    "games": 113,
    "links": 78,
-   "frame_ok": 45,
+   "frame_ok": 46,
    "frame_blocked": 0,
-   "broken": 33,
+   "broken": 32,
    "checked": 78,
-   "fail_rate": 0.423
+   "fail_rate": 0.41
   },
   {
    "provider": "Clawbuster",

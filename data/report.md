@@ -1,6 +1,6 @@
-# Report 2026-12-30
+# Report 2026-12-31
 
-Games: 40660 | links: 11239 | checked in frame: 11239 | open in frame: 8307 | blocked: 2506 | broken: 426
+Games: 40660 | links: 11239 | checked in frame: 11239 | open in frame: 8308 | blocked: 2506 | broken: 425
 
 ## Needs repair
 
@@ -13,7 +13,7 @@ Games: 40660 | links: 11239 | checked in frame: 11239 | open in frame: 8307 | bl
 - Fazi: 100% of 121 failed
 - Air Dice: 57% of 113 failed
 - Tom Horn Gaming: 32% of 121 failed
-- YOriginal: 42% of 78 failed
+- YOriginal: 41% of 78 failed
 - Clawbuster: 71% of 70 failed
 - OneTouch: 49% of 98 failed
 - Slotopia: 100% of 63 failed
@@ -122,7 +122,7 @@ Games: 40660 | links: 11239 | checked in frame: 11239 | open in frame: 8307 | bl
 | Slot Factory | 117 | 0 | 0 | 0 | 0 | 0 |
 | Thunderkick | 116 | 0 | 0 | 0 | 0 | 0 |
 | Mancala Gaming | 114 | 0 | 0 | 0 | 0 | 0 |
-| YOriginal | 113 | 78 | 78 | 45 | 0 | 33 |
+| YOriginal | 113 | 78 | 78 | 46 | 0 | 32 |
 | Clawbuster | 112 | 70 | 70 | 20 | 47 | 3 |
 | Zillion Games | 110 | 70 | 70 | 70 | 0 | 0 |
 | Fugaso | 109 | 18 | 18 | 18 | 0 | 0 |
