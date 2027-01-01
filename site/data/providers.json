@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:42Z",
+ "updated": "2027-01-01T11:41Z",
  "providers": [
   {
    "provider": "KA Gaming",
@@ -865,11 +865,11 @@
    "provider": "Air Dice",
    "games": 130,
    "links": 113,
-   "frame_ok": 48,
+   "frame_ok": 47,
    "frame_blocked": 0,
-   "broken": 65,
+   "broken": 66,
    "checked": 113,
-   "fail_rate": 0.575
+   "fail_rate": 0.584
   },
   {
    "provider": "Belatra",

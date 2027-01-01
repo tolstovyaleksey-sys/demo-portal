@@ -1,6 +1,6 @@
-# Report 2026-12-31
+# Report 2027-01-01
 
-Games: 40660 | links: 11239 | checked in frame: 11239 | open in frame: 8308 | blocked: 2506 | broken: 425
+Games: 40660 | links: 11239 | checked in frame: 11239 | open in frame: 8307 | blocked: 2506 | broken: 426
 
 ## Needs repair
 
@@ -11,7 +11,7 @@ Games: 40660 | links: 11239 | checked in frame: 11239 | open in frame: 8308 | bl
 - Booming Games: 100% of 259 failed
 - Endorphina: 100% of 243 failed
 - Fazi: 100% of 121 failed
-- Air Dice: 57% of 113 failed
+- Air Dice: 58% of 113 failed
 - Tom Horn Gaming: 32% of 121 failed
 - YOriginal: 41% of 78 failed
 - Clawbuster: 71% of 70 failed
@@ -107,7 +107,7 @@ Games: 40660 | links: 11239 | checked in frame: 11239 | open in frame: 8308 | bl
 | JDB Gaming | 134 | 0 | 0 | 0 | 0 | 0 |
 | Barbara Bang | 131 | 0 | 0 | 0 | 0 | 0 |
 | Capecod Gaming | 131 | 0 | 0 | 0 | 0 | 0 |
-| Air Dice | 130 | 113 | 113 | 48 | 0 | 65 |
+| Air Dice | 130 | 113 | 113 | 47 | 0 | 66 |
 | Belatra | 129 | 0 | 0 | 0 | 0 | 0 |
 | Tom Horn Gaming | 128 | 121 | 121 | 82 | 0 | 39 |
 | Spinberry | 128 | 0 | 0 | 0 | 0 | 0 |
