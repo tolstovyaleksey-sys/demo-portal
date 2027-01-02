@@ -1,6 +1,6 @@
-# Report 2027-01-01
+# Report 2027-01-02
 
-Games: 40660 | links: 11239 | checked in frame: 11239 | open in frame: 8307 | blocked: 2506 | broken: 426
+Games: 40660 | links: 11239 | checked in frame: 11239 | open in frame: 8309 | blocked: 2506 | broken: 424
 
 ## Needs repair
 
@@ -73,7 +73,7 @@ Games: 40660 | links: 11239 | checked in frame: 11239 | open in frame: 8307 | bl
 | Playnetic | 193 | 180 | 180 | 174 | 0 | 6 |
 | Ainsworth | 193 | 0 | 0 | 0 | 0 | 0 |
 | Skywind | 188 | 0 | 0 | 0 | 0 | 0 |
-| Gaming Realms | 183 | 156 | 156 | 149 | 0 | 7 |
+| Gaming Realms | 183 | 156 | 156 | 150 | 0 | 6 |
 | Urgent Games | 182 | 165 | 165 | 165 | 0 | 0 |
 | BF Games | 180 | 21 | 21 | 21 | 0 | 0 |
 | PG Soft | 180 | 0 | 0 | 0 | 0 | 0 |
@@ -281,7 +281,7 @@ Games: 40660 | links: 11239 | checked in frame: 11239 | open in frame: 8307 | bl
 | 7Rings Gaming | 35 | 0 | 0 | 0 | 0 | 0 |
 | Ninja Gaming | 35 | 0 | 0 | 0 | 0 | 0 |
 | Boldplay | 34 | 12 | 12 | 12 | 0 | 0 |
-| Armadillo Studios | 34 | 27 | 27 | 25 | 0 | 2 |
+| Armadillo Studios | 34 | 27 | 27 | 26 | 0 | 1 |
 | Revolver Gaming | 34 | 34 | 34 | 34 | 0 | 0 |
 | Crazy Tooth Studio | 34 | 0 | 0 | 0 | 0 | 0 |
 | King Show Games | 34 | 0 | 0 | 0 | 0 | 0 |

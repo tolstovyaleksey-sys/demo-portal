@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:41Z",
+ "updated": "2027-01-02T11:10Z",
  "providers": [
   {
    "provider": "KA Gaming",
@@ -525,11 +525,11 @@
    "provider": "Gaming Realms",
    "games": 183,
    "links": 156,
-   "frame_ok": 149,
+   "frame_ok": 150,
    "frame_blocked": 0,
-   "broken": 7,
+   "broken": 6,
    "checked": 156,
-   "fail_rate": 0.045
+   "fail_rate": 0.038
   },
   {
    "provider": "Urgent Games",
@@ -2605,11 +2605,11 @@
    "provider": "Armadillo Studios",
    "games": 34,
    "links": 27,
-   "frame_ok": 25,
+   "frame_ok": 26,
    "frame_blocked": 0,
-   "broken": 2,
+   "broken": 1,
    "checked": 27,
-   "fail_rate": 0.074
+   "fail_rate": 0.037
   },
   {
    "provider": "Revolver Gaming",
